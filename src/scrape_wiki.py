@@ -11,6 +11,7 @@ url = "https://onepiece.fandom.com/api.php"
 params = {
     "action": "parse",
     "format": "json",
+    "redirects": True,
 }
 
 # load canon character list created by get_characters.py
