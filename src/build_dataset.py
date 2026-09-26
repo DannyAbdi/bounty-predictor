@@ -2,7 +2,7 @@ import json
 import pandas as pd
 from pathlib import Path
 
-corpus_path = Path("data/character_corpus.json")
+corpus_path = Path("data/character_corpus_cleaned.json")
 labels_path = Path("data/bounty_labels.csv")
 
 # Load character corpus and bounty labels
