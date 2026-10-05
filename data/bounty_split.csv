@@ -1,0 +1,128 @@
+character,group,partition,validation_fold
+Albion,Albion,test,-1
+Alvida,Alvida,development,1
+Arlong,Arlong,development,5
+Babe,baroque_pair,development,5
+Bartolomeo,Bartolomeo,development,4
+Basil Hawkins,Basil Hawkins,test,-1
+Bellamy,Bellamy,development,3
+Belo Betty,Belo Betty,development,2
+Bentham,Bentham,development,1
+Bepo,Bepo,development,5
+Black Maria,Black Maria,development,4
+Bluejam,Bluejam,test,-1
+Boa Hancock,Boa Hancock,test,-1
+Boa Marigold,boa_sisters,development,4
+Boa Sandersonia,boa_sisters,development,4
+Bobbin,Bobbin,development,3
+Bobby Funk,funk_brothers,development,3
+Brogy,giants_pair,test,-1
+Brook,Brook,development,2
+Buggy,Buggy,development,1
+Caesar Clown,Caesar Clown,development,5
+Capone Bege,Capone Bege,development,4
+Caribou,Caribou,development,3
+Cavendish,Cavendish,test,-1
+Chadros Higelyges,Chadros Higelyges,development,2
+Charlotte Cracker,Charlotte Cracker,development,1
+Charlotte Daifuku,Charlotte Daifuku,development,5
+Charlotte Katakuri,Charlotte Katakuri,development,4
+Charlotte Linlin,Charlotte Linlin,development,3
+Charlotte Lola,Charlotte Lola,development,2
+Charlotte Mont-d'Or,Charlotte Mont-d'Or,development,1
+Charlotte Oven,Charlotte Oven,test,-1
+Charlotte Perospero,Charlotte Perospero,development,5
+Charlotte Smoothie,Charlotte Smoothie,development,4
+Charlotte Snack,Charlotte Snack,development,3
+Chew,Chew,development,2
+Chinjao,Chinjao,test,-1
+Coribou,Coribou,development,1
+Crocodile,Crocodile,development,5
+Curly Dadan,Curly Dadan,development,4
+Demalo Black,Demalo Black,development,3
+Devil Dias,Devil Dias,test,-1
+Dorry,giants_pair,test,-1
+Dracule Mihawk,Dracule Mihawk,development,2
+Drophy,baroque_pair,development,5
+Edward Newgate,Edward Newgate,development,1
+Edward Weevil,Edward Weevil,development,5
+Eustass Kid,Eustass Kid,test,-1
+Fisher Tiger,Fisher Tiger,development,4
+Foxy,Foxy,test,-1
+Franky,Franky,development,3
+Galdino,Galdino,test,-1
+Gambia,Gambia,test,-1
+Gecko Moria,Gecko Moria,development,2
+Gem,Gem,test,-1
+Gin,Gin,development,1
+Ginny,Ginny,development,5
+Gol D. Roger,Gol D. Roger,development,4
+Gotti,Gotti,development,3
+Gyro,Gyro,development,2
+Hatchan,Hatchan,development,1
+Helmeppo,marine_pair,development,2
+Hibari,Hibari,development,5
+Higuma,Higuma,test,-1
+Izou,Izou,development,4
+Jack,Jack,development,3
+Jango,Jango,development,2
+Jewelry Bonney,Jewelry Bonney,development,1
+Jinbe,Jinbe,development,5
+Kaidou,Kaidou,development,4
+Karasu,Karasu,test,-1
+Kelly Funk,funk_brothers,development,3
+King,King,development,3
+Koby,marine_pair,development,2
+Krieg,Krieg,test,-1
+Kujaku,Kujaku,test,-1
+Kuro,Kuro,development,2
+Kuroobi,Kuroobi,development,1
+Lacuba,Lacuba,development,5
+Lindbergh,Lindbergh,development,4
+Lip Doughty,Lip Doughty,test,-1
+Little Oars Jr.,Little Oars Jr.,development,3
+Loki,Loki,development,2
+Marianne,Marianne,test,-1
+Marshall D. Teach,Marshall D. Teach,development,1
+Masira,saruyama_pair,development,1
+Mikazuki,Mikazuki,development,5
+Mikita,Mikita,development,4
+Monkey D. Garp,Monkey D. Garp,development,3
+Monkey D. Luffy,Monkey D. Luffy,development,2
+Mont Blanc Cricket,Mont Blanc Cricket,development,1
+Morley,Morley,development,5
+Nami,Nami,development,4
+Nico Olvia,Nico Olvia,development,3
+Nico Robin,Nico Robin,development,2
+Orlumbus,Orlumbus,development,1
+Page One,Page One,development,5
+Peachbeard,Peachbeard,development,4
+Pedro,Pedro,development,3
+Pekoms,Pekoms,development,2
+Polo Marco,Polo Marco,test,-1
+Porchemy,Porchemy,test,-1
+Portgas D. Ace,Portgas D. Ace,development,1
+Prince Grus,Prince Grus,development,5
+Queen,Queen,development,4
+Roronoa Zoro,Roronoa Zoro,development,3
+Roshio,Roshio,development,2
+Sai,Sai,development,1
+Sanji,Sanji,development,5
+Sarquiss,Sarquiss,development,4
+Sasaki,Sasaki,development,3
+Scratchmen Apoo,Scratchmen Apoo,development,2
+Sentomaru,Sentomaru,development,1
+Shanks,Shanks,development,5
+Shoujou,saruyama_pair,development,1
+Squard,Squard,development,4
+Suleiman,Suleiman,test,-1
+Tamago,Tamago,development,3
+Tony Tony Chopper,Tony Tony Chopper,development,2
+Trafalgar D. Water Law,Trafalgar D. Water Law,development,1
+Ulti,Ulti,test,-1
+Usopp,Usopp,development,5
+Vito,Vito,test,-1
+Wellington,Wellington,development,4
+Who's-Who,Who's-Who,development,3
+Yeti Cool Brothers,Yeti Cool Brothers,development,2
+Zala,Zala,development,1
