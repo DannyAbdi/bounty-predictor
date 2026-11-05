@@ -1,0 +1,64 @@
+{
+    "model_config": {
+        "features": "tfidf_mean_length_100",
+        "algorithm": "ridge",
+        "target": "sqrt",
+        "alpha": 0.01,
+        "C": null,
+        "gamma": null,
+        "training_policy": "all",
+        "high_bounty_weight": 2.0
+    },
+    "feature_spec": {
+        "tfidf": true,
+        "semantic": "mean",
+        "length_weight": 1.0,
+        "family": "Fusion"
+    },
+    "tfidf_config": {
+        "stop_words": "english",
+        "ngram_range": [
+            1,
+            2
+        ],
+        "min_df": 2,
+        "max_features": 10000,
+        "sublinear_tf": true
+    },
+    "selection_metric": "MAE",
+    "training_exclusions": [],
+    "high_bounty_threshold": 1000000000,
+    "embedding_dimension": 384,
+    "embedding_config": "a0f792fc1dfb94d6",
+    "embedding_file_sha256": "bfb0abdd8e85466dd5eb000e300b39bb6a1fb8ee34de5aae88d16d14b245479a",
+    "development_characters": 101,
+    "outer_cv_folds": 5,
+    "inner_cv_folds": 3,
+    "random_state": 42,
+    "sklearn_version": "1.6.1",
+    "dataset_sha256": "1201aed9e48a6fd4daf028079f8e034677016fa54f58ba3c1e0a424c071a991d",
+    "split_sha256": "0964fca5872d16091ae580eb3641f6d04178c5ef5ae4f7ec8e34a5847de27a6b",
+    "selection_cv_metrics": {
+        "MAE": 396060910.61465794,
+        "RMSE": 698125031.8481624,
+        "Median AE": 229394526.10207137,
+        "RMSLE": 4.660274912630722,
+        "R2": 0.6780931975821747,
+        "MAE excluding low outliers": 396272553.55992895,
+        "MAE regular characters": 388110025.71027815,
+        "MAE high bounty": 1150511073.064563,
+        "High bounty signed error": -984504073.8675611
+    },
+    "nested_cv_metrics": {
+        "MAE": 444994412.72525555,
+        "RMSE": 901983446.287054,
+        "Median AE": 144913661.06692266,
+        "RMSLE": 2.0224018661219163,
+        "R2": 0.46264552744680776,
+        "MAE excluding low outliers": 448873849.0544218,
+        "MAE regular characters": 429486290.8679996,
+        "MAE high bounty": 1627857980.2415235,
+        "High bounty signed error": -1182712690.7493815
+    },
+    "held_out_test_evaluated": false
+}
