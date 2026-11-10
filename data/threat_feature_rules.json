@@ -1,0 +1,485 @@
+{
+    "version": 1,
+    "categories": {
+        "combat_victory": {
+            "mention": "\\b(?:defeated|overpowered|knocked out|overwhelmed|vanquished|beat)\\b",
+            "direct": "(?:(?:has|had)\\s+)?(?:defeated|overpowered|knocked out|overwhelmed|vanquished|beat)\\b"
+        },
+        "elite_combat": {
+            "mention": "\\b(?:fought|clashed with|battled|challenged|held off|stood against)\\b[^.!?]{0,80}\\b(?:admiral|emperor|yonko|warlord|commander)\\b",
+            "direct": "(?:(?:has|had)\\s+)?(?:fought|clashed with|battled|challenged|held off|stood against)\\s+(?:(?:an?|the|former|marine)\\s+)*(?:admiral|emperor|yonko|warlord|commander)\\b"
+        },
+        "observation_haki": {
+            "mention": "\\b(?:observation haki|kenbunshoku haki)\\b",
+            "direct": "(?:can use|could use|uses?|used|possesses?|possessed|mastered|has mastered|is capable of using)\\s+(?:advanced\\s+)?(?:observation haki|kenbunshoku haki)\\b"
+        },
+        "armament_haki": {
+            "mention": "\\b(?:armament haki|busoshoku haki)\\b",
+            "direct": "(?:can use|could use|uses?|used|possesses?|possessed|mastered|has mastered|is capable of using)\\s+(?:advanced\\s+)?(?:armament haki|busoshoku haki)\\b"
+        },
+        "conquerors_haki": {
+            "mention": "\\b(?:conqueror['’]s haki|haoshoku haki|supreme king haki)\\b",
+            "direct": "(?:can use|could use|uses?|used|possesses?|possessed|mastered|has mastered|is capable of using)\\s+(?:advanced\\s+)?(?:conqueror['’]s haki|haoshoku haki|supreme king haki)\\b"
+        },
+        "advanced_haki": {
+            "mention": "\\b(?:advanced\\s+(?:observation|armament|conqueror['’]s)\\s+haki|future sight|internal destruction|haki infusion)\\b",
+            "direct": "(?:can use|could use|uses?|used|possesses?|possessed|mastered|has mastered|is capable of using)\\s+(?:advanced\\s+(?:observation|armament|conqueror['’]s)\\s+haki|future sight|internal destruction|haki infusion)\\b"
+        },
+        "devil_fruit": {
+            "mention": "\\b(?:devil fruit|logia|paramecia|zoan|mythical zoan|ancient zoan)\\b",
+            "direct": "(?:ate|consumed|has eaten|possesses?|possessed|is the user of)\\s+(?:(?:an?|the)\\s+)?[^.!?]{0,70}\\b(?:devil fruit|logia|paramecia|zoan|no mi)\\b"
+        },
+        "fruit_awakening": {
+            "mention": "\\b(?:awakening|awakened|awaken)\\b[^.!?]{0,60}\\b(?:devil fruit|fruit|powers?|abilities)\\b|\\b(?:devil fruit|fruit)\\b[^.!?]{0,60}\\b(?:awakening|awakened)\\b",
+            "direct": "(?:has awakened|had awakened|awakened)\\s+(?:his|her|their|the)\\s+(?:devil fruit|fruit|devil fruit powers?)\\b"
+        },
+        "leadership": {
+            "mention": "\\b(?:captain|commander|leader|chief|admiral|general|second-in-command|commands|leads)\\b",
+            "direct": "(?:is|was|became|serves as|served as)\\s+(?:(?:an?|the|former)\\s+)*(?:captain|commander|leader|chief|admiral|general|second-in-command)\\b|(?:commands?|commanded|leads?|led)\\s+(?:a|an|the|his|her|their)\\s+(?:crew|fleet|army|forces|organisation|organization|division|unit)\\b"
+        },
+        "emperor_status": {
+            "mention": "\\b(?:four emperors|yonko|emperor of the sea|pirate emperor)\\b",
+            "direct": "(?:is|was|became)\\s+(?:one of the four emperors|(?:an?|the)\\s+(?:pirate emperor|emperor of the sea|yonko))\\b"
+        },
+        "emperor_affiliation": {
+            "mention": "\\b(?:straw hat pirates|red hair pirates|whitebeard pirates|blackbeard pirates|big mom pirates|beasts pirates|cross guild)\\b",
+            "direct": "(?:is|was|became)\\s+(?:(?:an?|the|former)\\s+)*(?:member|officer|commander|captain)\\s+of\\s+(?:the\\s+)?(?:straw hat pirates|red hair pirates|whitebeard pirates|blackbeard pirates|big mom pirates|beasts pirates|cross guild)\\b|joined\\s+(?:the\\s+)?(?:straw hat pirates|red hair pirates|whitebeard pirates|blackbeard pirates|big mom pirates|beasts pirates|cross guild)\\b"
+        },
+        "revolutionary_affiliation": {
+            "mention": "\\b(?:revolutionary army|revolutionaries|revolutionary forces)\\b",
+            "direct": "(?:is|was|became)\\s+(?:(?:an?|the|former)\\s+)*(?:member|officer|commander|leader)\\s+of\\s+(?:the\\s+)?revolutionary army\\b|joined\\s+(?:the\\s+)?revolutionary army\\b"
+        },
+        "marine_affiliation": {
+            "mention": "\\b(?:marines|marine officer|vice admiral|rear admiral|fleet admiral|marine headquarters)\\b",
+            "direct": "(?:is|was|became)\\s+(?:(?:an?|the|former|marine)\\s+)*(?:marine|marine officer|vice admiral|rear admiral|fleet admiral|admiral)\\b|joined\\s+(?:the\\s+)?marines\\b"
+        },
+        "government_opposition": {
+            "mention": "\\b(?:opposed|opposes|attacked|defied|challenged|rebelled against|declared war on)\\b[^.!?]{0,60}\\b(?:world government|celestial dragons|world nobles)\\b",
+            "direct": "(?:(?:has|had)\\s+)?(?:opposed|opposes|attacked|defied|challenged|rebelled against|declared war on)\\s+(?:the\\s+)?(?:world government|celestial dragons|world nobles)\\b"
+        },
+        "forbidden_knowledge": {
+            "mention": "\\b(?:poneglyphs?|void century|ancient weapons?|true history|forbidden knowledge)\\b",
+            "direct": "(?:can read|could read|reads?|read|can decipher|deciphered|knows how to read)\\s+(?:the\\s+)?poneglyphs?\\b|(?:knows|knew|learned|discovered|has knowledge of)\\s+(?:the\\s+|about\\s+the\\s+)?(?:void century|ancient weapons?|true history)\\b"
+        },
+        "criminal_activity": {
+            "mention": "\\b(?:escaped from|broke out of|attacked|destroyed|invaded|raided|assassinated)\\b",
+            "direct": "(?:(?:has|had)\\s+)?(?:escaped from|broke out of)\\s+(?:the\\s+)?(?:impel down|prison|government custody)\\b|(?:(?:has|had)\\s+)?(?:attacked|destroyed|invaded|raided)\\s+(?:the\\s+)?(?:marine base|marine headquarters|government facility|enies lobby|kingdom|island)\\b"
+        },
+        "military_resources": {
+            "mention": "\\b(?:fleet|army|military forces|subordinates|territories|territory|armada|allied crews)\\b",
+            "direct": "(?:commands?|commanded|controls?|controlled|leads?|led|possesses?|possessed)\\s+(?:(?:an?|the|large|powerful|vast|his|her|their|own)\\s+)*(?:fleet|army|military forces|territories|territory|armada|allied crews)\\b"
+        },
+        "reputation": {
+            "mention": "\\b(?:pirate king|world['’]s strongest|legendary pirate|legendary figure|infamous|notorious|feared|renowned)\\b",
+            "direct": "(?:is|was|became)\\s+(?:known as|recognised as|recognized as|regarded as|considered)\\s+(?:the\\s+|an?\\s+)?(?:pirate king|world['’]s strongest|legendary pirate|legendary figure)\\b|(?:is|was|became)\\s+(?:the\\s+|an?\\s+)?(?:pirate king|legendary pirate|legendary figure|infamous|notorious|feared|renowned)\\b"
+        }
+    },
+    "character_aliases": {
+        "Alvida": [
+            "Alvida"
+        ],
+        "Arlong": [
+            "Arlong"
+        ],
+        "Babe": [
+            "Babe"
+        ],
+        "Bartolomeo": [
+            "Bartolomeo"
+        ],
+        "Bellamy": [
+            "Bellamy"
+        ],
+        "Belo Betty": [
+            "Belo Betty",
+            "Betty"
+        ],
+        "Bentham": [
+            "Bentham"
+        ],
+        "Bepo": [
+            "Bepo"
+        ],
+        "Black Maria": [
+            "Black Maria",
+            "Maria"
+        ],
+        "Boa Marigold": [
+            "Boa Marigold",
+            "Marigold"
+        ],
+        "Boa Sandersonia": [
+            "Boa Sandersonia",
+            "Sandersonia"
+        ],
+        "Bobbin": [
+            "Bobbin"
+        ],
+        "Bobby Funk": [
+            "Bobby Funk"
+        ],
+        "Brook": [
+            "Brook"
+        ],
+        "Buggy": [
+            "Buggy"
+        ],
+        "Caesar Clown": [
+            "Caesar Clown",
+            "Clown"
+        ],
+        "Capone Bege": [
+            "Capone Bege",
+            "Bege"
+        ],
+        "Caribou": [
+            "Caribou"
+        ],
+        "Chadros Higelyges": [
+            "Chadros Higelyges",
+            "Higelyges"
+        ],
+        "Charlotte Cracker": [
+            "Charlotte Cracker",
+            "Cracker"
+        ],
+        "Charlotte Daifuku": [
+            "Charlotte Daifuku",
+            "Daifuku"
+        ],
+        "Charlotte Katakuri": [
+            "Charlotte Katakuri",
+            "Katakuri"
+        ],
+        "Charlotte Linlin": [
+            "Charlotte Linlin",
+            "Linlin"
+        ],
+        "Charlotte Lola": [
+            "Charlotte Lola",
+            "Lola"
+        ],
+        "Charlotte Mont-d'Or": [
+            "Charlotte Mont-d'Or"
+        ],
+        "Charlotte Perospero": [
+            "Charlotte Perospero",
+            "Perospero"
+        ],
+        "Charlotte Smoothie": [
+            "Charlotte Smoothie",
+            "Smoothie"
+        ],
+        "Charlotte Snack": [
+            "Charlotte Snack",
+            "Snack"
+        ],
+        "Chew": [
+            "Chew"
+        ],
+        "Coribou": [
+            "Coribou"
+        ],
+        "Crocodile": [
+            "Crocodile"
+        ],
+        "Curly Dadan": [
+            "Curly Dadan",
+            "Dadan"
+        ],
+        "Demalo Black": [
+            "Demalo Black",
+            "Black"
+        ],
+        "Dracule Mihawk": [
+            "Dracule Mihawk",
+            "Mihawk"
+        ],
+        "Drophy": [
+            "Drophy"
+        ],
+        "Edward Newgate": [
+            "Edward Newgate"
+        ],
+        "Edward Weevil": [
+            "Edward Weevil",
+            "Weevil"
+        ],
+        "Fisher Tiger": [
+            "Fisher Tiger",
+            "Tiger"
+        ],
+        "Franky": [
+            "Franky"
+        ],
+        "Gecko Moria": [
+            "Gecko Moria",
+            "Moria"
+        ],
+        "Gin": [
+            "Gin"
+        ],
+        "Ginny": [
+            "Ginny"
+        ],
+        "Gol D. Roger": [
+            "Gol D. Roger",
+            "Roger"
+        ],
+        "Gotti": [
+            "Gotti"
+        ],
+        "Gyro": [
+            "Gyro"
+        ],
+        "Hatchan": [
+            "Hatchan"
+        ],
+        "Helmeppo": [
+            "Helmeppo"
+        ],
+        "Hibari": [
+            "Hibari"
+        ],
+        "Izou": [
+            "Izou"
+        ],
+        "Jack": [
+            "Jack"
+        ],
+        "Jango": [
+            "Jango"
+        ],
+        "Jewelry Bonney": [
+            "Jewelry Bonney",
+            "Bonney"
+        ],
+        "Jinbe": [
+            "Jinbe"
+        ],
+        "Kaidou": [
+            "Kaidou"
+        ],
+        "Kelly Funk": [
+            "Kelly Funk"
+        ],
+        "King": [
+            "King"
+        ],
+        "Koby": [
+            "Koby"
+        ],
+        "Kuro": [
+            "Kuro"
+        ],
+        "Kuroobi": [
+            "Kuroobi"
+        ],
+        "Lacuba": [
+            "Lacuba"
+        ],
+        "Lindbergh": [
+            "Lindbergh"
+        ],
+        "Little Oars Jr.": [
+            "Little Oars Jr."
+        ],
+        "Loki": [
+            "Loki"
+        ],
+        "Marshall D. Teach": [
+            "Marshall D. Teach"
+        ],
+        "Masira": [
+            "Masira"
+        ],
+        "Mikazuki": [
+            "Mikazuki"
+        ],
+        "Mikita": [
+            "Mikita"
+        ],
+        "Monkey D. Garp": [
+            "Monkey D. Garp",
+            "Garp"
+        ],
+        "Monkey D. Luffy": [
+            "Monkey D. Luffy",
+            "Luffy"
+        ],
+        "Mont Blanc Cricket": [
+            "Mont Blanc Cricket",
+            "Cricket"
+        ],
+        "Morley": [
+            "Morley"
+        ],
+        "Nami": [
+            "Nami"
+        ],
+        "Nico Olvia": [
+            "Nico Olvia",
+            "Olvia"
+        ],
+        "Nico Robin": [
+            "Nico Robin",
+            "Robin"
+        ],
+        "Orlumbus": [
+            "Orlumbus"
+        ],
+        "Page One": [
+            "Page One"
+        ],
+        "Peachbeard": [
+            "Peachbeard"
+        ],
+        "Pedro": [
+            "Pedro"
+        ],
+        "Pekoms": [
+            "Pekoms"
+        ],
+        "Portgas D. Ace": [
+            "Portgas D. Ace"
+        ],
+        "Prince Grus": [
+            "Prince Grus",
+            "Grus"
+        ],
+        "Queen": [
+            "Queen"
+        ],
+        "Roronoa Zoro": [
+            "Roronoa Zoro",
+            "Zoro"
+        ],
+        "Roshio": [
+            "Roshio"
+        ],
+        "Sai": [
+            "Sai"
+        ],
+        "Sanji": [
+            "Sanji"
+        ],
+        "Sarquiss": [
+            "Sarquiss"
+        ],
+        "Sasaki": [
+            "Sasaki"
+        ],
+        "Scratchmen Apoo": [
+            "Scratchmen Apoo",
+            "Apoo"
+        ],
+        "Sentomaru": [
+            "Sentomaru"
+        ],
+        "Shanks": [
+            "Shanks"
+        ],
+        "Shoujou": [
+            "Shoujou"
+        ],
+        "Squard": [
+            "Squard"
+        ],
+        "Tamago": [
+            "Tamago"
+        ],
+        "Tony Tony Chopper": [
+            "Tony Tony Chopper",
+            "Chopper"
+        ],
+        "Trafalgar D. Water Law": [
+            "Trafalgar D. Water Law"
+        ],
+        "Usopp": [
+            "Usopp"
+        ],
+        "Wellington": [
+            "Wellington"
+        ],
+        "Who's-Who": [
+            "Who's-Who"
+        ],
+        "Yeti Cool Brothers": [
+            "Yeti Cool Brothers",
+            "Brothers"
+        ],
+        "Zala": [
+            "Zala"
+        ]
+    },
+    "ambiguous_short_names": [
+        "Blue",
+        "Jack",
+        "Kid",
+        "King",
+        "Law",
+        "Newgate",
+        "Queen",
+        "Red",
+        "Teach"
+    ],
+    "attribution": "sentence_initial_named_subject",
+    "mention_density": "log1p_mentions_per_100_sentences",
+    "feature_columns": [
+        "combat_victory_mentioned",
+        "combat_victory_mention_density",
+        "combat_victory_direct_evidence",
+        "elite_combat_mentioned",
+        "elite_combat_mention_density",
+        "elite_combat_direct_evidence",
+        "observation_haki_mentioned",
+        "observation_haki_mention_density",
+        "observation_haki_direct_evidence",
+        "armament_haki_mentioned",
+        "armament_haki_mention_density",
+        "armament_haki_direct_evidence",
+        "conquerors_haki_mentioned",
+        "conquerors_haki_mention_density",
+        "conquerors_haki_direct_evidence",
+        "advanced_haki_mentioned",
+        "advanced_haki_mention_density",
+        "advanced_haki_direct_evidence",
+        "devil_fruit_mentioned",
+        "devil_fruit_mention_density",
+        "devil_fruit_direct_evidence",
+        "fruit_awakening_mentioned",
+        "fruit_awakening_mention_density",
+        "fruit_awakening_direct_evidence",
+        "leadership_mentioned",
+        "leadership_mention_density",
+        "leadership_direct_evidence",
+        "emperor_status_mentioned",
+        "emperor_status_mention_density",
+        "emperor_status_direct_evidence",
+        "emperor_affiliation_mentioned",
+        "emperor_affiliation_mention_density",
+        "emperor_affiliation_direct_evidence",
+        "revolutionary_affiliation_mentioned",
+        "revolutionary_affiliation_mention_density",
+        "revolutionary_affiliation_direct_evidence",
+        "marine_affiliation_mentioned",
+        "marine_affiliation_mention_density",
+        "marine_affiliation_direct_evidence",
+        "government_opposition_mentioned",
+        "government_opposition_mention_density",
+        "government_opposition_direct_evidence",
+        "forbidden_knowledge_mentioned",
+        "forbidden_knowledge_mention_density",
+        "forbidden_knowledge_direct_evidence",
+        "criminal_activity_mentioned",
+        "criminal_activity_mention_density",
+        "criminal_activity_direct_evidence",
+        "military_resources_mentioned",
+        "military_resources_mention_density",
+        "military_resources_direct_evidence",
+        "reputation_mentioned",
+        "reputation_mention_density",
+        "reputation_direct_evidence"
+    ],
+    "development_only": true
+}
