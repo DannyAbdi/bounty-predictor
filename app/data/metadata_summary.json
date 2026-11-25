@@ -1,0 +1,16 @@
+{
+  "metadata_source": "https://www.onepieceapi.com",
+  "metadata_processed_at": "2026-12-18T14:08:03.241577+00:00",
+  "prediction_model_version": "1.0",
+  "total_characters": 1544,
+  "matched_characters": 1492,
+  "portrait_references": 1492,
+  "approved_public_portraits": 0,
+  "known_bounties": 178,
+  "current_bounties": 168,
+  "last_known_bounties": 10,
+  "unknown_bounties": 1366,
+  "external_bounty_conflicts": 20,
+  "original_predictions_modified": false,
+  "model_retrained": false
+}

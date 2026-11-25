@@ -1,0 +1,25 @@
+{
+    "model_version": "1.0",
+    "features": "fusion_threat_1",
+    "algorithm": "ridge",
+    "target": "sqrt",
+    "alpha": 0.01,
+    "solver": "lsqr",
+    "tolerance": 1e-06,
+    "high_bounty_weight": 2.0,
+    "high_bounty_threshold": 1000000000,
+    "threat_weight": 1.0,
+    "training_policy": "all",
+    "selection_metric": "MAE",
+    "tfidf_config": {
+        "stop_words": "english",
+        "ngram_range": [
+            1,
+            2
+        ],
+        "min_df": 2,
+        "max_features": 10000,
+        "sublinear_tf": true
+    },
+    "embedding_config": "a0f792fc1dfb94d6"
+}

@@ -1,0 +1,4746 @@
+[
+  {
+    "created_at": "2026-11-02T04:27:02.855231+00:00",
+    "id": "88de9396-fa1b-4b33-aca2-f1877fe9dbda",
+    "name": {
+      "en": "Magnolia",
+      "jp": "マグノリア",
+      "romaji": "Magunoria"
+    },
+    "age": null,
+    "status": "Deceased",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/magnolia.webp",
+    "extra_data": {
+      "first_appearance": "Chapter 1158"
+    },
+    "first_episode": null,
+    "canon": true,
+    "first_chapter": 1158,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "0d3426fa-a63d-4067-91ef-3203a4add4e5",
+        "kind": "natural",
+        "name": {
+          "en": "Humans",
+          "jp": "人間族",
+          "romaji": "Ningen-zoku"
+        },
+        "slug": "humans"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.855231+00:00",
+    "id": "8d808af4-b3b9-4915-89b0-008e56aa707a",
+    "name": {
+      "en": "Chocho",
+      "jp": "お蝶々",
+      "romaji": "O-Chōchō"
+    },
+    "age": null,
+    "status": "Alive",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/chocho.webp",
+    "extra_data": {
+      "first_appearance": "Chapter 921; Episode 912"
+    },
+    "first_episode": 912,
+    "canon": true,
+    "first_chapter": 921,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "0d3426fa-a63d-4067-91ef-3203a4add4e5",
+        "kind": "natural",
+        "name": {
+          "en": "Humans",
+          "jp": "人間族",
+          "romaji": "Ningen-zoku"
+        },
+        "slug": "humans"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.855231+00:00",
+    "id": "97f66b4d-82f2-4677-b43a-f11d80d3b43b",
+    "name": {
+      "en": "Oli",
+      "jp": "オリ婆",
+      "romaji": "Ori-bā"
+    },
+    "age": null,
+    "status": "Alive",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/oli.webp",
+    "extra_data": {
+      "occupation": "Pirate Captain",
+      "affiliation": "Red Hair Pirates",
+      "first_appearance": "Chapter 1076; Episode 1109"
+    },
+    "first_episode": 1109,
+    "canon": true,
+    "first_chapter": 1076,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [
+      {
+        "id": "4e3e63af-e51a-4ba5-ba11-5458f2d7c5c1",
+        "name": {
+          "en": "Red Hair Pirates"
+        },
+        "is_active": true
+      }
+    ],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "0d3426fa-a63d-4067-91ef-3203a4add4e5",
+        "kind": "natural",
+        "name": {
+          "en": "Humans",
+          "jp": "人間族",
+          "romaji": "Ningen-zoku"
+        },
+        "slug": "humans"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.855231+00:00",
+    "id": "984e2ab3-e66e-4edb-a834-808536d11cc1",
+    "name": {
+      "en": "Iyan'eno Chinode",
+      "jp": "イヤンエーノウ・チノデ",
+      "romaji": "Iyan'ēnō Chinode"
+    },
+    "age": 24,
+    "status": "Alive",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/iyan-eno-chinode.webp",
+    "extra_data": {
+      "occupation": "Newspaper Columnist",
+      "affiliation": "World Economy News Paper",
+      "first_appearance": "Chapter 1074; Episode 1106"
+    },
+    "first_episode": 1106,
+    "canon": true,
+    "first_chapter": 1074,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [
+      {
+        "id": "afa7bbf5-c3c9-440d-9292-e365047dd2c5",
+        "name": {
+          "en": "World Economy News Paper"
+        },
+        "is_active": true
+      }
+    ],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "0d3426fa-a63d-4067-91ef-3203a4add4e5",
+        "kind": "natural",
+        "name": {
+          "en": "Humans",
+          "jp": "人間族",
+          "romaji": "Ningen-zoku"
+        },
+        "slug": "humans"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.855231+00:00",
+    "id": "9ac096c9-68bc-46d7-8d62-cb6437ce2f4d",
+    "name": {
+      "en": "Marie",
+      "jp": "マリィ",
+      "romaji": "Marī"
+    },
+    "age": null,
+    "status": "Alive",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": {
+      "day": 2,
+      "label": {
+        "en": "November 2nd"
+      },
+      "month": 11
+    },
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/marie.webp",
+    "extra_data": {
+      "origin": "Grand Line",
+      "occupation": "Slave; Nurse (former)",
+      "affiliation": "Saint Charlos; Judy",
+      "first_appearance": "Chapter 499; Episode 393"
+    },
+    "first_episode": 393,
+    "canon": true,
+    "first_chapter": 499,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "0d3426fa-a63d-4067-91ef-3203a4add4e5",
+        "kind": "natural",
+        "name": {
+          "en": "Humans",
+          "jp": "人間族",
+          "romaji": "Ningen-zoku"
+        },
+        "slug": "humans"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.855231+00:00",
+    "id": "9f5170f9-fc78-4575-bfd7-b9019575b1a1",
+    "name": {
+      "en": "Mansherry",
+      "jp": "マンシェリー",
+      "romaji": "Mansherī"
+    },
+    "age": 25,
+    "status": "Alive",
+    "height": 20,
+    "blood_type": "X",
+    "birthday": {
+      "day": 28,
+      "label": {
+        "en": "January 28th"
+      },
+      "month": 1
+    },
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/mansherry.webp",
+    "extra_data": {
+      "origin": "Grand Line (Green Bit)",
+      "occupation": "Princess",
+      "affiliation": "Tontatta Kingdom",
+      "first_appearance": "Chapter 717; Episode 647"
+    },
+    "first_episode": 647,
+    "canon": true,
+    "first_chapter": 717,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [
+      {
+        "id": "4f6a14b3-e7b0-4310-bde2-2738b3e39f1a",
+        "name": {
+          "en": "Heal-Heal Fruit",
+          "jp": "チユチユの実",
+          "romaji": "Chiyu Chiyu no Mi"
+        },
+        "type": "Paramecia",
+        "sub_type": null,
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-paramecia.webp",
+        "is_active": true
+      }
+    ],
+    "affiliations": [
+      {
+        "id": "43a4f5e0-e64f-4505-bfc1-49935f002ca6",
+        "name": {
+          "en": "Tontatta Kingdom"
+        },
+        "is_active": true
+      }
+    ],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "28925c37-3dc7-494b-8f5c-613d063d9e1c",
+        "kind": "natural",
+        "name": {
+          "en": "Dwarves",
+          "jp": "小人族",
+          "romaji": "Kobito-zoku"
+        },
+        "slug": "dwarves"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.855231+00:00",
+    "id": "a1d85e66-4e3c-43ef-bcbd-f39aceb6fe5b",
+    "name": {
+      "en": "Muret",
+      "jp": "ミュレ",
+      "romaji": "Myure"
+    },
+    "age": null,
+    "status": "Unknown",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/muret.webp",
+    "extra_data": {
+      "origin": "North Blue (Notice)",
+      "occupation": "Doctor",
+      "affiliation": "Bellamy Pirates (former)",
+      "first_appearance": "Chapter 223; Episode 146"
+    },
+    "first_episode": 146,
+    "canon": true,
+    "first_chapter": 223,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [
+      {
+        "id": "8403298b-79b6-4e6b-b966-1123789d0ce2",
+        "name": {
+          "en": "Bellamy Pirates"
+        },
+        "is_active": false
+      }
+    ],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "0d3426fa-a63d-4067-91ef-3203a4add4e5",
+        "kind": "natural",
+        "name": {
+          "en": "Humans",
+          "jp": "人間族",
+          "romaji": "Ningen-zoku"
+        },
+        "slug": "humans"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.855231+00:00",
+    "id": "a2257ef5-20d8-4500-b29a-d28919b005e7",
+    "name": {
+      "en": "Rika",
+      "jp": "リカ",
+      "romaji": "Rika"
+    },
+    "age": null,
+    "status": "Alive",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": {
+      "day": 18,
+      "label": {
+        "en": "June 18th"
+      },
+      "month": 6
+    },
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/rika.webp",
+    "extra_data": {
+      "origin": "East Blue",
+      "occupation": "Waitress",
+      "affiliation": "Marines (153rd Branch)",
+      "first_appearance": "Chapter 3; Episode 2"
+    },
+    "first_episode": 2,
+    "canon": true,
+    "first_chapter": 3,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [
+      {
+        "id": "415ba53f-f81e-499f-8a51-3af4bc9eb6f3",
+        "name": {
+          "en": "153rd Branch"
+        },
+        "is_active": true
+      },
+      {
+        "id": "1e282593-7f3e-4f40-8734-ab0ecc43e8ce",
+        "name": {
+          "en": "Marines"
+        },
+        "is_active": true
+      }
+    ],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "0d3426fa-a63d-4067-91ef-3203a4add4e5",
+        "kind": "natural",
+        "name": {
+          "en": "Humans",
+          "jp": "人間族",
+          "romaji": "Ningen-zoku"
+        },
+        "slug": "humans"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.855231+00:00",
+    "id": "a2d53cc7-fad8-4e58-90fa-0f2d4631f6f2",
+    "name": {
+      "en": "Miss Father's Day",
+      "jp": "ミス・ファーザーズデー",
+      "romaji": "Misu Fāzāzu Dē"
+    },
+    "age": null,
+    "status": "Alive",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": {
+      "day": 21,
+      "label": {
+        "en": "June 21st"
+      },
+      "month": 6
+    },
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/miss-father-s-day.webp",
+    "extra_data": {
+      "occupation": "Frontier Agent; Sniper",
+      "affiliation": "Baroque Works (former)",
+      "first_appearance": "Chapter 205; Episode 124"
+    },
+    "first_episode": 124,
+    "canon": true,
+    "first_chapter": 205,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [
+      {
+        "id": "1d268036-0f1e-4a27-ad31-23bbb93b2548",
+        "name": {
+          "en": "Baroque Works"
+        },
+        "is_active": false
+      }
+    ],
+    "weapons": [
+      {
+        "id": "d8fa700a-8508-47c5-95af-1aba877c7cae",
+        "name": {
+          "en": "Gero Gero Gun",
+          "jp": "ゲロゲロ銃",
+          "romaji": "Gerogero Gan"
+        },
+        "type": "Customized flintlock",
+        "grade": null,
+        "category": "projectile",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/weapons/gero-gero-gun.webp",
+        "is_active": true
+      }
+    ],
+    "haki": [],
+    "races": [
+      {
+        "id": "0d3426fa-a63d-4067-91ef-3203a4add4e5",
+        "kind": "natural",
+        "name": {
+          "en": "Humans",
+          "jp": "人間族",
+          "romaji": "Ningen-zoku"
+        },
+        "slug": "humans"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.855231+00:00",
+    "id": "a70e2d9d-ab44-4cc0-9b6b-322ff46c87b7",
+    "name": {
+      "en": "Mato",
+      "jp": "マト",
+      "romaji": "Mato"
+    },
+    "age": null,
+    "status": "Alive",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/mato.webp",
+    "extra_data": {
+      "occupation": "Bartender",
+      "first_appearance": "Chapter 1076; Episode 1109"
+    },
+    "first_episode": 1109,
+    "canon": true,
+    "first_chapter": 1076,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "d119e026-ae94-4b60-b5d4-f9adeeb9a9ea",
+        "kind": "natural",
+        "name": {
+          "en": "Giants",
+          "jp": "巨人族",
+          "romaji": "Kyojin-zoku"
+        },
+        "slug": "giants"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.855231+00:00",
+    "id": "a7d59416-f4d1-4803-b02f-97ed12e836e2",
+    "name": {
+      "en": "Cocoa",
+      "jp": "ココア",
+      "romaji": "Kokoa"
+    },
+    "age": 27,
+    "status": "Alive",
+    "height": 138,
+    "blood_type": "X",
+    "birthday": {
+      "day": 7,
+      "label": {
+        "en": "November 7th"
+      },
+      "month": 11
+    },
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/cocoa.webp",
+    "extra_data": {
+      "origin": "East Blue",
+      "occupation": "Pirate",
+      "affiliation": "Fake Straw Hat Crew",
+      "first_appearance": "Chapter 598; Episode 518"
+    },
+    "first_episode": 518,
+    "canon": true,
+    "first_chapter": 598,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "0d3426fa-a63d-4067-91ef-3203a4add4e5",
+        "kind": "natural",
+        "name": {
+          "en": "Humans",
+          "jp": "人間族",
+          "romaji": "Ningen-zoku"
+        },
+        "slug": "humans"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.855231+00:00",
+    "id": "a96b7d8c-efb1-4ef4-837e-62fa88b68ab1",
+    "name": {
+      "en": "Grabar",
+      "jp": "グラバー",
+      "romaji": "Gurabā"
+    },
+    "age": null,
+    "status": "Alive",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/grabar.webp",
+    "extra_data": {
+      "affiliation": "Tontatta Kingdom",
+      "first_appearance": "Chapter 717; Episode 647"
+    },
+    "first_episode": 647,
+    "canon": true,
+    "first_chapter": 717,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [
+      {
+        "id": "43a4f5e0-e64f-4505-bfc1-49935f002ca6",
+        "name": {
+          "en": "Tontatta Kingdom"
+        },
+        "is_active": true
+      }
+    ],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "28925c37-3dc7-494b-8f5c-613d063d9e1c",
+        "kind": "natural",
+        "name": {
+          "en": "Dwarves",
+          "jp": "小人族",
+          "romaji": "Kobito-zoku"
+        },
+        "slug": "dwarves"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.855231+00:00",
+    "id": "aa554e83-cea8-4086-bcc1-958c31de51a9",
+    "name": {
+      "en": "Nure-Onna",
+      "jp": "濡れ女",
+      "romaji": "Nure-Onna"
+    },
+    "age": null,
+    "status": "Alive",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/nure-onna.webp",
+    "extra_data": {
+      "occupation": "Gifter",
+      "affiliation": "Beasts Pirates",
+      "first_appearance": "Chapter 998; Episode 1013"
+    },
+    "first_episode": 1013,
+    "canon": true,
+    "first_chapter": 998,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [
+      {
+        "id": "96ff175e-cf87-4310-83f6-4f4d0a459e2b",
+        "name": {
+          "en": "Beasts Pirates"
+        },
+        "is_active": true
+      }
+    ],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "0d3426fa-a63d-4067-91ef-3203a4add4e5",
+        "kind": "natural",
+        "name": {
+          "en": "Humans",
+          "jp": "人間族",
+          "romaji": "Ningen-zoku"
+        },
+        "slug": "humans"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.855231+00:00",
+    "id": "abb49f02-8264-4c1c-95d2-1ee7525a104a",
+    "name": {
+      "en": "Miss Saturday",
+      "jp": "ミス・サタデー",
+      "romaji": "Misu Satadē"
+    },
+    "age": null,
+    "status": "Alive",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/miss-saturday.webp",
+    "extra_data": {
+      "occupation": "Frontier Agent",
+      "affiliation": "Baroque Works (former)",
+      "first_appearance": "Chapter 155 (mentioned)"
+    },
+    "first_episode": null,
+    "canon": true,
+    "first_chapter": 155,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [
+      {
+        "id": "1d268036-0f1e-4a27-ad31-23bbb93b2548",
+        "name": {
+          "en": "Baroque Works"
+        },
+        "is_active": false
+      }
+    ],
+    "weapons": [],
+    "haki": [],
+    "races": []
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.855231+00:00",
+    "id": "ad299265-4e00-4f8a-ae87-e55640bf5ec9",
+    "name": {
+      "en": "Maidy",
+      "jp": "メイディ",
+      "romaji": "Meidi"
+    },
+    "age": null,
+    "status": "Alive",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/maidy.webp",
+    "extra_data": {
+      "occupation": "Lady's maid",
+      "affiliation": "Nefertari Family",
+      "first_appearance": "Chapter 215; Episode 129"
+    },
+    "first_episode": 129,
+    "canon": true,
+    "first_chapter": 215,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [
+      {
+        "id": "4f5a5bb9-175d-4a5a-a256-e6b378b7bc70",
+        "name": {
+          "en": "Nefertari Family"
+        },
+        "is_active": true
+      }
+    ],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "0d3426fa-a63d-4067-91ef-3203a4add4e5",
+        "kind": "natural",
+        "name": {
+          "en": "Humans",
+          "jp": "人間族",
+          "romaji": "Ningen-zoku"
+        },
+        "slug": "humans"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.855231+00:00",
+    "id": "ae5f041b-d43f-4adc-9a56-24a7ff7192d3",
+    "name": {
+      "en": "Muti",
+      "jp": "ムティ",
+      "romaji": "Muti"
+    },
+    "age": null,
+    "status": "Alive",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/muti.webp",
+    "extra_data": {
+      "first_appearance": "Chapter 623; Episode 543"
+    },
+    "first_episode": 543,
+    "canon": true,
+    "first_chapter": 623,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "0d3426fa-a63d-4067-91ef-3203a4add4e5",
+        "kind": "natural",
+        "name": {
+          "en": "Humans",
+          "jp": "人間族",
+          "romaji": "Ningen-zoku"
+        },
+        "slug": "humans"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.855231+00:00",
+    "id": "ae99b623-c9cb-4619-8ba4-0c233d9b5859",
+    "name": {
+      "en": "Mani",
+      "jp": "マニ"
+    },
+    "age": null,
+    "status": "Unknown",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/mani.webp",
+    "extra_data": {
+      "origin": "North Blue (Notice)",
+      "occupation": "Combatant",
+      "affiliation": "Bellamy Pirates",
+      "first_appearance": "Chapter 223; Episode 146"
+    },
+    "first_episode": 146,
+    "canon": true,
+    "first_chapter": 223,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [
+      {
+        "id": "8403298b-79b6-4e6b-b966-1123789d0ce2",
+        "name": {
+          "en": "Bellamy Pirates"
+        },
+        "is_active": true
+      }
+    ],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "0d3426fa-a63d-4067-91ef-3203a4add4e5",
+        "kind": "natural",
+        "name": {
+          "en": "Humans",
+          "jp": "人間族",
+          "romaji": "Ningen-zoku"
+        },
+        "slug": "humans"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.855231+00:00",
+    "id": "b0a35be6-88cb-4525-b1c2-7bc0fdb7855f",
+    "name": {
+      "en": "Ettara Chaunkai",
+      "jp": "エッタラ・チャウンカイ",
+      "romaji": "Ettara Chaunkai"
+    },
+    "age": null,
+    "status": "Alive",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/ettara-chaunkai.webp",
+    "extra_data": {
+      "first_appearance": "Chapter 960 (cover)"
+    },
+    "first_episode": null,
+    "canon": true,
+    "first_chapter": 960,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "0d3426fa-a63d-4067-91ef-3203a4add4e5",
+        "kind": "natural",
+        "name": {
+          "en": "Humans",
+          "jp": "人間族",
+          "romaji": "Ningen-zoku"
+        },
+        "slug": "humans"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.855231+00:00",
+    "id": "b105d0b8-e363-4107-ab3f-1a8e5ab0fd2c",
+    "name": {
+      "en": "Lemoncheese",
+      "jp": "レモンチーズ",
+      "romaji": "Remonchīzu"
+    },
+    "age": null,
+    "status": "Alive",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/lemoncheese.webp",
+    "extra_data": {
+      "occupation": "Queen of the Bestland Kingdom",
+      "affiliation": "Levely",
+      "first_appearance": "Chapter 906; Episode 884"
+    },
+    "first_episode": 884,
+    "canon": true,
+    "first_chapter": 906,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "0d3426fa-a63d-4067-91ef-3203a4add4e5",
+        "kind": "natural",
+        "name": {
+          "en": "Humans",
+          "jp": "人間族",
+          "romaji": "Ningen-zoku"
+        },
+        "slug": "humans"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.855231+00:00",
+    "id": "b20c27e5-9e56-41d1-bd7c-a84e6186353c",
+    "name": {
+      "en": "Johanna",
+      "jp": "ヨハンナ",
+      "romaji": "Yohanna"
+    },
+    "age": 28,
+    "status": "Alive",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/johanna.webp",
+    "extra_data": {
+      "occupation": "Student",
+      "affiliation": "Walrus School",
+      "first_appearance": "Chapter 1135; Episode 1164"
+    },
+    "first_episode": 1164,
+    "canon": true,
+    "first_chapter": 1135,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [
+      {
+        "id": "22cfacb8-5516-4f1f-8256-de875d66967f",
+        "name": {
+          "en": "Walrus School"
+        },
+        "is_active": true
+      }
+    ],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "d119e026-ae94-4b60-b5d4-f9adeeb9a9ea",
+        "kind": "natural",
+        "name": {
+          "en": "Giants",
+          "jp": "巨人族",
+          "romaji": "Kyojin-zoku"
+        },
+        "slug": "giants"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.855231+00:00",
+    "id": "bb20dad3-7390-4e00-b74a-5d1839509777",
+    "name": {
+      "en": "Yuki",
+      "jp": "ユキ",
+      "romaji": "Yuki"
+    },
+    "age": null,
+    "status": "Unknown",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": {
+      "day": 17,
+      "label": {
+        "en": "December 17th"
+      },
+      "month": 12
+    },
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/yuki.webp",
+    "extra_data": {
+      "origin": "Grand Line",
+      "first_appearance": "Chapter 129; Episode 78"
+    },
+    "first_episode": 78,
+    "canon": true,
+    "first_chapter": 129,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "0d3426fa-a63d-4067-91ef-3203a4add4e5",
+        "kind": "natural",
+        "name": {
+          "en": "Humans",
+          "jp": "人間族",
+          "romaji": "Ningen-zoku"
+        },
+        "slug": "humans"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.855231+00:00",
+    "id": "bd6cd9c7-c8f0-4d8f-9bb5-df42897b7438",
+    "name": {
+      "en": "Cosette",
+      "jp": "コゼット",
+      "romaji": "Kozetto"
+    },
+    "age": null,
+    "status": "Alive",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": {
+      "day": 2,
+      "label": {
+        "en": "May 2nd"
+      },
+      "month": 5
+    },
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/cosette.webp",
+    "extra_data": {
+      "occupation": "Head Chef",
+      "affiliation": "Germa Kingdom",
+      "first_appearance": "Chapter 839; Episode 800"
+    },
+    "first_episode": 800,
+    "canon": true,
+    "first_chapter": 839,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [
+      {
+        "id": "831c7fe8-a61b-4b24-b783-4aa0671f41e1",
+        "name": {
+          "en": "Germa Kingdom"
+        },
+        "is_active": true
+      }
+    ],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "0d3426fa-a63d-4067-91ef-3203a4add4e5",
+        "kind": "natural",
+        "name": {
+          "en": "Humans",
+          "jp": "人間族",
+          "romaji": "Ningen-zoku"
+        },
+        "slug": "humans"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.855231+00:00",
+    "id": "be3212e4-4595-42d3-a84b-863b1b5c48d1",
+    "name": {
+      "en": "Misery",
+      "jp": "三千里",
+      "romaji": "Mizarī"
+    },
+    "age": null,
+    "status": "Unknown",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/misery.webp",
+    "extra_data": {
+      "origin": "Grand Line (Onigashima)",
+      "occupation": "Living Weapon; Servant",
+      "affiliation": "Big Mom Pirates",
+      "first_appearance": "Chapter 1039; Episode 1066"
+    },
+    "first_episode": 1066,
+    "canon": true,
+    "first_chapter": 1039,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [
+      {
+        "id": "1951e6f3-e04c-43a3-91fc-0f6126379e76",
+        "name": {
+          "en": "Big Mom Pirates"
+        },
+        "is_active": true
+      }
+    ],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "1c0f2590-f403-4834-8f1e-1d7a53f06c28",
+        "kind": "artificial",
+        "name": {
+          "en": "Homies",
+          "jp": "ホーミーズ",
+          "romaji": "Hōmīzu"
+        },
+        "slug": "homies"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.855231+00:00",
+    "id": "cb4f07ae-6bfa-4449-9414-7a1e8b82aabf",
+    "name": {
+      "en": "Marumieta",
+      "jp": "マルミエータ",
+      "romaji": "Marumiēta"
+    },
+    "age": null,
+    "status": "Alive",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/marumieta.webp",
+    "extra_data": {
+      "first_appearance": "Chapter 436"
+    },
+    "first_episode": null,
+    "canon": true,
+    "first_chapter": 436,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "0d3426fa-a63d-4067-91ef-3203a4add4e5",
+        "kind": "natural",
+        "name": {
+          "en": "Humans",
+          "jp": "人間族",
+          "romaji": "Ningen-zoku"
+        },
+        "slug": "humans"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.855231+00:00",
+    "id": "cc9a14e3-63d8-4458-932c-07fad39fd2d3",
+    "name": {
+      "en": "Lulis",
+      "jp": "ルリス",
+      "romaji": "Rurisu"
+    },
+    "age": null,
+    "status": "Alive",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/lulis.webp",
+    "extra_data": {
+      "origin": "Grand Line (Ryugu Kingdom)",
+      "occupation": "Dancer",
+      "affiliation": "Mermaid Cafe Dancers",
+      "first_appearance": "Chapter 608; Episode 527"
+    },
+    "first_episode": 527,
+    "canon": true,
+    "first_chapter": 608,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "a60da43d-0429-49af-a6c4-6c138c083ac0",
+        "kind": "natural",
+        "name": {
+          "en": "Merfolk",
+          "jp": "人魚",
+          "romaji": "Ningyo"
+        },
+        "slug": "merfolk"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.855231+00:00",
+    "id": "cd2dd9bb-0c71-4557-a982-c78ab6a6ef22",
+    "name": {
+      "en": "Karin",
+      "jp": "カリン",
+      "romaji": "Karin"
+    },
+    "age": 23,
+    "status": "Alive",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/karin.webp",
+    "extra_data": {
+      "occupation": "Student",
+      "affiliation": "Walrus School",
+      "first_appearance": "Chapter 1134; Episode 1164"
+    },
+    "first_episode": 1164,
+    "canon": true,
+    "first_chapter": 1134,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [
+      {
+        "id": "22cfacb8-5516-4f1f-8256-de875d66967f",
+        "name": {
+          "en": "Walrus School"
+        },
+        "is_active": true
+      }
+    ],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "d119e026-ae94-4b60-b5d4-f9adeeb9a9ea",
+        "kind": "natural",
+        "name": {
+          "en": "Giants",
+          "jp": "巨人族",
+          "romaji": "Kyojin-zoku"
+        },
+        "slug": "giants"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.855231+00:00",
+    "id": "cd5075dd-c64d-4a12-ab4f-3af8a2f014b5",
+    "name": {
+      "en": "Kinderella",
+      "jp": "キンデレラ",
+      "romaji": "Kinderera"
+    },
+    "age": null,
+    "status": "Alive",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": {
+      "day": 20,
+      "label": {
+        "en": "January 20th"
+      },
+      "month": 1
+    },
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/kinderella.webp",
+    "extra_data": {
+      "epithet": "\"Miss Universe\"",
+      "occupation": "Miss Universe; Queen of the Evil Black Drum Kingdom",
+      "affiliation": "Evil Black Drum Kingdom",
+      "first_appearance": "Chapter 261 (cover); Episode 778"
+    },
+    "first_episode": 778,
+    "canon": true,
+    "first_chapter": 261,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "0d3426fa-a63d-4067-91ef-3203a4add4e5",
+        "kind": "natural",
+        "name": {
+          "en": "Humans",
+          "jp": "人間族",
+          "romaji": "Ningen-zoku"
+        },
+        "slug": "humans"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.855231+00:00",
+    "id": "d1c3fee8-a21d-4fb9-9cc3-aed27bd938c0",
+    "name": {
+      "en": "Octopako",
+      "jp": "オクトパ子",
+      "romaji": "Okutopako"
+    },
+    "age": null,
+    "status": "Alive",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": {
+      "day": 5,
+      "label": {
+        "en": "August 5th"
+      },
+      "month": 8
+    },
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/octopako.webp",
+    "extra_data": {
+      "origin": "Grand Line (Ryugu Kingdom)",
+      "first_appearance": "Chapter 203 (cover); Episode 531‎"
+    },
+    "first_episode": 531,
+    "canon": true,
+    "first_chapter": 203,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "d7a0ea8c-db36-49b6-bab1-b0688e2e547f",
+        "kind": "natural",
+        "name": {
+          "en": "Fish-Men",
+          "jp": "魚人",
+          "romaji": "Gyojin"
+        },
+        "slug": "fish-men"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.855231+00:00",
+    "id": "d9e3f23c-d43a-44fd-b5c2-e8a64c5abdea",
+    "name": {
+      "en": "Nerine",
+      "jp": "ネリネ",
+      "romaji": "Nerine"
+    },
+    "age": null,
+    "status": "Alive",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": {
+      "day": 15,
+      "label": {
+        "en": "December 15th"
+      },
+      "month": 12
+    },
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/nerine.webp",
+    "extra_data": {
+      "origin": "Calm Belt (Amazon Lily)",
+      "occupation": "Kuja warrior",
+      "affiliation": "Kuja",
+      "first_appearance": "Chapter 514; Episode 408"
+    },
+    "first_episode": 408,
+    "canon": true,
+    "first_chapter": 514,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [
+      {
+        "id": "1653f7b0-85f4-4987-a7cb-ba993c613c17",
+        "name": {
+          "en": "Kuja"
+        },
+        "is_active": true
+      }
+    ],
+    "weapons": [],
+    "haki": [
+      "armament"
+    ],
+    "races": [
+      {
+        "id": "a78329b6-8749-49bd-8ed9-5955b4cfe8c9",
+        "kind": "natural",
+        "name": {
+          "en": "Kuja",
+          "jp": "九蛇",
+          "romaji": null
+        },
+        "slug": "kuja"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.855231+00:00",
+    "id": "ddfc7c38-e156-4310-a8e4-d0cc1cf1b787",
+    "name": {
+      "en": "Chocolat",
+      "jp": "ショコラ",
+      "romaji": "Shokora"
+    },
+    "age": 26,
+    "status": "Unknown",
+    "height": 181,
+    "blood_type": "X",
+    "birthday": {
+      "day": 21,
+      "label": {
+        "en": "September 21st"
+      },
+      "month": 9
+    },
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/chocolat.webp",
+    "extra_data": {
+      "origin": "East Blue",
+      "occupation": "Pirate",
+      "affiliation": "Fake Straw Hat Crew",
+      "first_appearance": "Chapter 598; Episode 517"
+    },
+    "first_episode": 517,
+    "canon": true,
+    "first_chapter": 598,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "0d3426fa-a63d-4067-91ef-3203a4add4e5",
+        "kind": "natural",
+        "name": {
+          "en": "Humans",
+          "jp": "人間族",
+          "romaji": "Ningen-zoku"
+        },
+        "slug": "humans"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.855231+00:00",
+    "id": "e12c5306-2eb9-41b2-9c53-598af146013e",
+    "name": {
+      "en": "Negikuma Maria",
+      "jp": "ネギ熊まりあ",
+      "romaji": "Negikuma Maria"
+    },
+    "age": 43,
+    "status": "Alive",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": {
+      "day": 14,
+      "label": {
+        "en": "November 14th"
+      },
+      "month": 11
+    },
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/negikuma-maria.webp",
+    "extra_data": {
+      "origin": "Grand Line (Drum Island)",
+      "occupation": "Housewife",
+      "first_appearance": "Chapter 133; Episode 80"
+    },
+    "first_episode": 80,
+    "canon": true,
+    "first_chapter": 133,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "0d3426fa-a63d-4067-91ef-3203a4add4e5",
+        "kind": "natural",
+        "name": {
+          "en": "Humans",
+          "jp": "人間族",
+          "romaji": "Ningen-zoku"
+        },
+        "slug": "humans"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.855231+00:00",
+    "id": "e3b65f29-8029-4371-a622-729f2bf59e90",
+    "name": {
+      "en": "Estrid",
+      "jp": "エストリッダ",
+      "romaji": "Esutoridda"
+    },
+    "age": null,
+    "status": "Deceased",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/estrid.webp",
+    "extra_data": {
+      "origin": "Grand Line (Elbaph)",
+      "occupation": "Queen of the Warland Kingdom",
+      "affiliation": "Elbaph Royal Family",
+      "first_appearance": "Chapter 1153"
+    },
+    "first_episode": null,
+    "canon": true,
+    "first_chapter": 1153,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "d119e026-ae94-4b60-b5d4-f9adeeb9a9ea",
+        "kind": "natural",
+        "name": {
+          "en": "Giants",
+          "jp": "巨人族",
+          "romaji": "Kyojin-zoku"
+        },
+        "slug": "giants"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.855231+00:00",
+    "id": "e63eb1f3-8655-461e-9f2e-d7016933c62d",
+    "name": {
+      "en": "Kanezenny",
+      "jp": "カネゼニー",
+      "romaji": "Kanezenī"
+    },
+    "age": null,
+    "status": "Alive",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/kanezenny.webp",
+    "extra_data": {
+      "occupation": "Farmer",
+      "first_appearance": "Chapter 398; Episode 278"
+    },
+    "first_episode": 278,
+    "canon": true,
+    "first_chapter": 398,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "0d3426fa-a63d-4067-91ef-3203a4add4e5",
+        "kind": "natural",
+        "name": {
+          "en": "Humans",
+          "jp": "人間族",
+          "romaji": "Ningen-zoku"
+        },
+        "slug": "humans"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.855231+00:00",
+    "id": "e6432256-93ca-4fbb-b0fa-089efd5b94e1",
+    "name": {
+      "en": "Didit",
+      "jp": "ディディット",
+      "romaji": "Diditto"
+    },
+    "age": null,
+    "status": "Alive",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/didit.webp",
+    "extra_data": {
+      "occupation": "Noble",
+      "affiliation": "Goa Kingdom",
+      "first_appearance": "Chapter 585; Episode 496"
+    },
+    "first_episode": 496,
+    "canon": true,
+    "first_chapter": 585,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [
+      {
+        "id": "972f6e35-f30a-4890-bc43-dd6469f75361",
+        "name": {
+          "en": "Goa Kingdom"
+        },
+        "is_active": true
+      }
+    ],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "0d3426fa-a63d-4067-91ef-3203a4add4e5",
+        "kind": "natural",
+        "name": {
+          "en": "Humans",
+          "jp": "人間族",
+          "romaji": "Ningen-zoku"
+        },
+        "slug": "humans"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.855231+00:00",
+    "id": "ecf381fa-f106-488d-bcb0-d94fc4527940",
+    "name": {
+      "en": "Gatherine",
+      "jp": "ギャサリン",
+      "romaji": "Gyasarin"
+    },
+    "age": null,
+    "status": "Unknown",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/gatherine.webp",
+    "extra_data": {
+      "occupation": "Waitress",
+      "affiliation": "World Government",
+      "first_appearance": "Chapter 379; Episode 266"
+    },
+    "first_episode": 266,
+    "canon": true,
+    "first_chapter": 379,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [
+      {
+        "id": "29d1f08e-4fc5-4415-a87c-9041d5fe9d0e",
+        "name": {
+          "en": "World Government"
+        },
+        "is_active": true
+      }
+    ],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "0d3426fa-a63d-4067-91ef-3203a4add4e5",
+        "kind": "natural",
+        "name": {
+          "en": "Humans",
+          "jp": "人間族",
+          "romaji": "Ningen-zoku"
+        },
+        "slug": "humans"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.855231+00:00",
+    "id": "ed750db0-d8f6-416b-8178-07dc2ad9ff1f",
+    "name": {
+      "en": "Kisegawa",
+      "jp": "きせ川",
+      "romaji": "Kisegawa"
+    },
+    "age": null,
+    "status": "Alive",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/kisegawa.webp",
+    "extra_data": {
+      "occupation": "Geisha",
+      "first_appearance": "Chapter 929; Episode 922"
+    },
+    "first_episode": 922,
+    "canon": true,
+    "first_chapter": 929,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "0d3426fa-a63d-4067-91ef-3203a4add4e5",
+        "kind": "natural",
+        "name": {
+          "en": "Humans",
+          "jp": "人間族",
+          "romaji": "Ningen-zoku"
+        },
+        "slug": "humans"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.855231+00:00",
+    "id": "edac6650-caa4-4e5b-814c-28f47598694d",
+    "name": {
+      "en": "Neggy",
+      "jp": "ネギー",
+      "romaji": "Negī"
+    },
+    "age": null,
+    "status": "Alive",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/neggy.webp",
+    "extra_data": {
+      "occupation": "Queen of the Gingapore Kingdom",
+      "affiliation": "Levely",
+      "first_appearance": "Chapter 906; Episode 884"
+    },
+    "first_episode": 884,
+    "canon": true,
+    "first_chapter": 906,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "0d3426fa-a63d-4067-91ef-3203a4add4e5",
+        "kind": "natural",
+        "name": {
+          "en": "Humans",
+          "jp": "人間族",
+          "romaji": "Ningen-zoku"
+        },
+        "slug": "humans"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.855231+00:00",
+    "id": "efe447ac-29e4-4298-b54e-18946b989f82",
+    "name": {
+      "en": "Matryo Princesses",
+      "jp": "マトリョー姫達",
+      "romaji": "Matoryō Hime-tachi"
+    },
+    "age": null,
+    "status": "Alive",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/matryo-princesses.webp",
+    "extra_data": {
+      "occupation": "Princesses of the Roshwan Kingdom",
+      "first_appearance": "Chapter 905; Episode 882"
+    },
+    "first_episode": 882,
+    "canon": true,
+    "first_chapter": 905,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "0d3426fa-a63d-4067-91ef-3203a4add4e5",
+        "kind": "natural",
+        "name": {
+          "en": "Humans",
+          "jp": "人間族",
+          "romaji": "Ningen-zoku"
+        },
+        "slug": "humans"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.855231+00:00",
+    "id": "f23353b2-9987-400f-9fad-c290a2dd74cf",
+    "name": {
+      "en": "Roji",
+      "jp": "ロジ",
+      "romaji": "Roji"
+    },
+    "age": null,
+    "status": "Deceased",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/roji.webp",
+    "extra_data": {
+      "occupation": "Housewife",
+      "first_appearance": "Chapter 391; Episode 275"
+    },
+    "first_episode": 275,
+    "canon": true,
+    "first_chapter": 391,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "0d3426fa-a63d-4067-91ef-3203a4add4e5",
+        "kind": "natural",
+        "name": {
+          "en": "Humans",
+          "jp": "人間族",
+          "romaji": "Ningen-zoku"
+        },
+        "slug": "humans"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.855231+00:00",
+    "id": "f48fc0a2-0858-4020-b70b-4c224968efed",
+    "name": {
+      "en": "Komane",
+      "jp": "コマネ"
+    },
+    "age": null,
+    "status": "Unknown",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/komane.webp",
+    "extra_data": {
+      "occupation": "Princess (former)",
+      "affiliation": "Lulusia Kingdom",
+      "first_appearance": "Chapter 903, Episode 879"
+    },
+    "first_episode": 879,
+    "canon": true,
+    "first_chapter": 903,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "0d3426fa-a63d-4067-91ef-3203a4add4e5",
+        "kind": "natural",
+        "name": {
+          "en": "Humans",
+          "jp": "人間族",
+          "romaji": "Ningen-zoku"
+        },
+        "slug": "humans"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.855231+00:00",
+    "id": "f6fd6d8f-3bcc-4079-9eb7-ce40871dd71f",
+    "name": {
+      "en": "Mizerka",
+      "jp": "ミゼルカ",
+      "romaji": "Mizeruka"
+    },
+    "age": null,
+    "status": "Alive",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/mizerka.webp",
+    "extra_data": {
+      "occupation": "Shinuchi",
+      "affiliation": "Beasts Pirates; Kurozumi Tama; Ninja-Pirate-Mink-Samurai Alliance (disbanded)",
+      "first_appearance": "Chapter 978; Episode 982"
+    },
+    "first_episode": 982,
+    "canon": true,
+    "first_chapter": 978,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [
+      {
+        "id": "96ff175e-cf87-4310-83f6-4f4d0a459e2b",
+        "name": {
+          "en": "Beasts Pirates"
+        },
+        "is_active": true
+      },
+      {
+        "id": "c9fcf42b-54a1-45e8-9e6c-694944a9af7b",
+        "name": {
+          "en": "Ninja-Pirate-Mink-Samurai Alliance"
+        },
+        "is_active": false
+      }
+    ],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "0d3426fa-a63d-4067-91ef-3203a4add4e5",
+        "kind": "natural",
+        "name": {
+          "en": "Humans",
+          "jp": "人間族",
+          "romaji": "Ningen-zoku"
+        },
+        "slug": "humans"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.855231+00:00",
+    "id": "f9707cd8-b285-41e6-a763-e66f3a025385",
+    "name": {
+      "en": "Noriko",
+      "jp": "のり子",
+      "romaji": "Noriko"
+    },
+    "age": null,
+    "status": "Alive",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/noriko.webp",
+    "extra_data": {
+      "first_appearance": "Chapter 940; Episode 937"
+    },
+    "first_episode": 937,
+    "canon": true,
+    "first_chapter": 940,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "0d3426fa-a63d-4067-91ef-3203a4add4e5",
+        "kind": "natural",
+        "name": {
+          "en": "Humans",
+          "jp": "人間族",
+          "romaji": "Ningen-zoku"
+        },
+        "slug": "humans"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.855231+00:00",
+    "id": "fa97f21f-cded-466d-9d39-416181ca9bdd",
+    "name": {
+      "en": "Koito",
+      "jp": "小糸",
+      "romaji": "Koito"
+    },
+    "age": null,
+    "status": "Alive",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/koito.webp",
+    "extra_data": {
+      "first_appearance": "Chapter 930; Episode 923"
+    },
+    "first_episode": 923,
+    "canon": true,
+    "first_chapter": 930,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "0d3426fa-a63d-4067-91ef-3203a4add4e5",
+        "kind": "natural",
+        "name": {
+          "en": "Humans",
+          "jp": "人間族",
+          "romaji": "Ningen-zoku"
+        },
+        "slug": "humans"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.855231+00:00",
+    "id": "fcb933cc-57bb-4c3e-a337-e78ff360bbfc",
+    "name": {
+      "en": "Furika",
+      "jp": "フリカ",
+      "romaji": "Furika"
+    },
+    "age": null,
+    "status": "Alive",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/furika.webp",
+    "extra_data": {
+      "first_appearance": "Chapter 960 (cover)"
+    },
+    "first_episode": null,
+    "canon": true,
+    "first_chapter": 960,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "0d3426fa-a63d-4067-91ef-3203a4add4e5",
+        "kind": "natural",
+        "name": {
+          "en": "Humans",
+          "jp": "人間族",
+          "romaji": "Ningen-zoku"
+        },
+        "slug": "humans"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.855231+00:00",
+    "id": "ff740da5-d4db-4028-819d-e857708ee4fb",
+    "name": {
+      "en": "Goldfish Princess",
+      "jp": "金魚姫",
+      "romaji": "Kingyohime"
+    },
+    "age": null,
+    "status": "Alive",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/goldfish-princess.webp",
+    "extra_data": {
+      "occupation": "Princess of Goldfish Empire",
+      "affiliation": "Goldfish Empire",
+      "first_appearance": "Chapter 189 (cover)"
+    },
+    "first_episode": null,
+    "canon": true,
+    "first_chapter": 189,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [],
+    "weapons": [],
+    "haki": [],
+    "races": []
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.855231+00:00",
+    "id": "ffeacbcb-4acd-44b9-bda8-f272cb0acf0d",
+    "name": {
+      "en": "Miss Catherina",
+      "jp": "ミス・キャサリーナ",
+      "romaji": "Misu Kyasarīna"
+    },
+    "age": null,
+    "status": "Alive",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": {
+      "day": 23,
+      "label": {
+        "en": "March 23rd"
+      },
+      "month": 3
+    },
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/miss-catherina.webp",
+    "extra_data": {
+      "origin": "East Blue",
+      "occupation": "Bounty Hunter",
+      "affiliation": "Baroque Works (Millions) (former)",
+      "first_appearance": "Chapter 106; Episode 64"
+    },
+    "first_episode": 64,
+    "canon": true,
+    "first_chapter": 106,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [
+      {
+        "id": "1d268036-0f1e-4a27-ad31-23bbb93b2548",
+        "name": {
+          "en": "Baroque Works"
+        },
+        "is_active": false
+      }
+    ],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "0d3426fa-a63d-4067-91ef-3203a4add4e5",
+        "kind": "natural",
+        "name": {
+          "en": "Humans",
+          "jp": "人間族",
+          "romaji": "Ningen-zoku"
+        },
+        "slug": "humans"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.592854+00:00",
+    "id": "0111091c-b3e0-46c6-9bef-4a92e0740400",
+    "name": {
+      "en": "Charlotte Mozart",
+      "jp": "シャーロット・モーツアルト",
+      "romaji": "Shārotto Mōtsaruto"
+    },
+    "age": 37,
+    "status": "Alive",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": {
+      "day": 20,
+      "label": {
+        "en": "December 20th"
+      },
+      "month": 12
+    },
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/charlotte-mozart.webp",
+    "extra_data": {
+      "occupation": "Pirate Officer",
+      "affiliation": "Charlotte Family; Big Mom Pirates",
+      "first_appearance": "Chapter 862; Episode 831 (fantasy), Episode 832"
+    },
+    "first_episode": 831,
+    "canon": true,
+    "first_chapter": 862,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [
+      {
+        "id": "1951e6f3-e04c-43a3-91fc-0f6126379e76",
+        "name": {
+          "en": "Big Mom Pirates"
+        },
+        "is_active": true
+      },
+      {
+        "id": "f2124356-55f5-440a-8c84-4c087de53134",
+        "name": {
+          "en": "Charlotte Family"
+        },
+        "is_active": true
+      }
+    ],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "0d3426fa-a63d-4067-91ef-3203a4add4e5",
+        "kind": "natural",
+        "name": {
+          "en": "Humans",
+          "jp": "人間族",
+          "romaji": "Ningen-zoku"
+        },
+        "slug": "humans"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.592854+00:00",
+    "id": "055fbbc2-123e-4a75-afea-90bb896a8d2c",
+    "name": {
+      "en": "Charlotte Marble",
+      "jp": "シャーロット・マーブル",
+      "romaji": "Shārotto Māburu"
+    },
+    "age": 25,
+    "status": "Alive",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": {
+      "day": 17,
+      "label": {
+        "en": "November 17th"
+      },
+      "month": 11
+    },
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/charlotte-marble.webp",
+    "extra_data": {
+      "occupation": "Pirate Officer",
+      "affiliation": "Charlotte Family; Big Mom Pirates",
+      "first_appearance": "Chapter 894; Episode 869"
+    },
+    "first_episode": 869,
+    "canon": true,
+    "first_chapter": 894,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [
+      {
+        "id": "1951e6f3-e04c-43a3-91fc-0f6126379e76",
+        "name": {
+          "en": "Big Mom Pirates"
+        },
+        "is_active": true
+      },
+      {
+        "id": "f2124356-55f5-440a-8c84-4c087de53134",
+        "name": {
+          "en": "Charlotte Family"
+        },
+        "is_active": true
+      }
+    ],
+    "weapons": [],
+    "haki": [],
+    "races": []
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.592854+00:00",
+    "id": "07e61a4f-f80e-4731-8c85-82a185d96b24",
+    "name": {
+      "en": "Charlotte Mondée",
+      "jp": "シャーロット・モンデ",
+      "romaji": "Shārotto Monde"
+    },
+    "age": 47,
+    "status": "Alive",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": {
+      "day": 10,
+      "label": {
+        "en": "December 10th"
+      },
+      "month": 12
+    },
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/charlotte-mondee.webp",
+    "extra_data": {
+      "occupation": "Pirate Officer",
+      "affiliation": "Charlotte Family; Big Mom Pirates",
+      "first_appearance": "Chapter 854; Episode 822"
+    },
+    "first_episode": 822,
+    "canon": true,
+    "first_chapter": 854,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [
+      {
+        "id": "1951e6f3-e04c-43a3-91fc-0f6126379e76",
+        "name": {
+          "en": "Big Mom Pirates"
+        },
+        "is_active": true
+      },
+      {
+        "id": "f2124356-55f5-440a-8c84-4c087de53134",
+        "name": {
+          "en": "Charlotte Family"
+        },
+        "is_active": true
+      }
+    ],
+    "weapons": [],
+    "haki": [],
+    "races": []
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.592854+00:00",
+    "id": "0a3dc86b-d943-479f-87d7-8da66e6b5a5a",
+    "name": {
+      "en": "Turco",
+      "jp": "トルコ",
+      "romaji": "Toruko"
+    },
+    "age": 45,
+    "status": "Alive",
+    "height": 258,
+    "blood_type": "X",
+    "birthday": {
+      "day": 29,
+      "label": {
+        "en": "October 29th"
+      },
+      "month": 10
+    },
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/turco.webp",
+    "extra_data": {
+      "origin": "East Blue",
+      "occupation": "Pirate",
+      "affiliation": "Fake Straw Hat Crew",
+      "first_appearance": "Chapter 598; Episode 517"
+    },
+    "first_episode": 517,
+    "canon": true,
+    "first_chapter": 598,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "0d3426fa-a63d-4067-91ef-3203a4add4e5",
+        "kind": "natural",
+        "name": {
+          "en": "Humans",
+          "jp": "人間族",
+          "romaji": "Ningen-zoku"
+        },
+        "slug": "humans"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.592854+00:00",
+    "id": "0d9e0e22-9974-4b2d-8ed5-598e4c472fa5",
+    "name": {
+      "en": "Charlotte Hachée",
+      "jp": "シャーロット・アッシュ",
+      "romaji": "Shārotto Asshu"
+    },
+    "age": 47,
+    "status": "Alive",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": {
+      "day": 10,
+      "label": {
+        "en": "December 10th"
+      },
+      "month": 12
+    },
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/charlotte-hachee.webp",
+    "extra_data": {
+      "occupation": "Pirate Officer",
+      "affiliation": "Charlotte Family; Big Mom Pirates",
+      "first_appearance": "Chapter 871"
+    },
+    "first_episode": null,
+    "canon": true,
+    "first_chapter": 871,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [
+      {
+        "id": "1951e6f3-e04c-43a3-91fc-0f6126379e76",
+        "name": {
+          "en": "Big Mom Pirates"
+        },
+        "is_active": true
+      },
+      {
+        "id": "f2124356-55f5-440a-8c84-4c087de53134",
+        "name": {
+          "en": "Charlotte Family"
+        },
+        "is_active": true
+      }
+    ],
+    "weapons": [],
+    "haki": [],
+    "races": []
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.592854+00:00",
+    "id": "10c72580-0223-4dc4-8d94-24154b93b303",
+    "name": {
+      "en": "Wellington",
+      "jp": "ウェリントン",
+      "romaji": "Werinton"
+    },
+    "age": null,
+    "status": "Unknown",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/wellington.webp",
+    "extra_data": {
+      "occupation": "Pirate",
+      "first_appearance": "Chapter 763; Episode 702"
+    },
+    "first_episode": 702,
+    "canon": true,
+    "first_chapter": 763,
+    "source": null,
+    "bounties": [
+      {
+        "id": "9b4eb88a-0867-4eef-a8e5-d82422d3e267",
+        "amount": 10000000,
+        "is_active": true,
+        "created_at": "2026-11-02T04:27:03.263482+00:00",
+        "character_id": "10c72580-0223-4dc4-8d94-24154b93b303"
+      }
+    ],
+    "devil_fruits": [],
+    "affiliations": [],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "0d3426fa-a63d-4067-91ef-3203a4add4e5",
+        "kind": "natural",
+        "name": {
+          "en": "Humans",
+          "jp": "人間族",
+          "romaji": "Ningen-zoku"
+        },
+        "slug": "humans"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.592854+00:00",
+    "id": "13b646ab-f74e-4824-b2ff-8ea52aaa2829",
+    "name": {
+      "en": "Banchina",
+      "jp": "バンキーナ",
+      "romaji": "Bankīna"
+    },
+    "age": null,
+    "status": "Deceased",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": {
+      "day": 17,
+      "label": {
+        "en": "December 17th"
+      },
+      "month": 12
+    },
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/banchina.webp",
+    "extra_data": {
+      "origin": "East Blue (Syrup Village)",
+      "first_appearance": "Chapter 41; Episode 17"
+    },
+    "first_episode": 17,
+    "canon": true,
+    "first_chapter": 41,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "0d3426fa-a63d-4067-91ef-3203a4add4e5",
+        "kind": "natural",
+        "name": {
+          "en": "Humans",
+          "jp": "人間族",
+          "romaji": "Ningen-zoku"
+        },
+        "slug": "humans"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.592854+00:00",
+    "id": "14608b36-fbc6-406c-b19f-dbcd26d74143",
+    "name": {
+      "en": "Urashima",
+      "jp": "浦島"
+    },
+    "age": null,
+    "status": "Alive",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/urashima.webp",
+    "extra_data": {
+      "occupation": "Sumo Wrestler",
+      "first_appearance": "Chapter 913; Episode 899"
+    },
+    "first_episode": 899,
+    "canon": true,
+    "first_chapter": 913,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "0d3426fa-a63d-4067-91ef-3203a4add4e5",
+        "kind": "natural",
+        "name": {
+          "en": "Humans",
+          "jp": "人間族",
+          "romaji": "Ningen-zoku"
+        },
+        "slug": "humans"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.592854+00:00",
+    "id": "14e505b9-06d7-406e-95e7-92269a9e3926",
+    "name": {
+      "en": "Belladonna",
+      "jp": "ベラドンナ",
+      "romaji": "Beradonna"
+    },
+    "age": null,
+    "status": "Alive",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": {
+      "day": 26,
+      "label": {
+        "en": "October 26th"
+      },
+      "month": 10
+    },
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/belladonna.webp",
+    "extra_data": {
+      "origin": "Calm Belt (Amazon Lily)",
+      "occupation": "Doctor",
+      "affiliation": "Kuja",
+      "first_appearance": "Chapter 514; Episode 408"
+    },
+    "first_episode": 408,
+    "canon": true,
+    "first_chapter": 514,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [
+      {
+        "id": "1653f7b0-85f4-4987-a7cb-ba993c613c17",
+        "name": {
+          "en": "Kuja"
+        },
+        "is_active": true
+      }
+    ],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "a78329b6-8749-49bd-8ed9-5955b4cfe8c9",
+        "kind": "natural",
+        "name": {
+          "en": "Kuja",
+          "jp": "九蛇",
+          "romaji": null
+        },
+        "slug": "kuja"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.592854+00:00",
+    "id": "1538b989-88c7-458f-b82c-8d23d00e3dfc",
+    "name": {
+      "en": "Utan Divers",
+      "jp": "ウータン・ダイバーズ",
+      "romaji": "Ūtan Daibāzu"
+    },
+    "age": null,
+    "status": "Alive",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/utan-divers.webp",
+    "extra_data": {
+      "occupation": "Pirates",
+      "affiliation": "Shoujou Pirates (Saruyama Alliance)",
+      "first_appearance": "Chapter 226; Episode 147"
+    },
+    "first_episode": 147,
+    "canon": true,
+    "first_chapter": 226,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [
+      {
+        "id": "c96ce5e6-de88-416a-8f7a-53278b155230",
+        "name": {
+          "en": "Saruyama Alliance"
+        },
+        "is_active": true
+      },
+      {
+        "id": "087c21f1-be4b-41eb-9c1e-7b68175d9dbb",
+        "name": {
+          "en": "Shoujou Pirates"
+        },
+        "is_active": true
+      }
+    ],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "0d3426fa-a63d-4067-91ef-3203a4add4e5",
+        "kind": "natural",
+        "name": {
+          "en": "Humans",
+          "jp": "人間族",
+          "romaji": "Ningen-zoku"
+        },
+        "slug": "humans"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.592854+00:00",
+    "id": "16f787f4-1b2f-4c47-b8a0-42cf56e1397e",
+    "name": {
+      "en": "Usunoro",
+      "jp": "うすのろ",
+      "romaji": "Usunoro"
+    },
+    "age": null,
+    "status": "Alive",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/usunoro.webp",
+    "extra_data": {
+      "occupation": "Shinuchi",
+      "affiliation": "Beasts Pirates (Armored Division)",
+      "first_appearance": "Chapter 978; Episode 982"
+    },
+    "first_episode": 982,
+    "canon": true,
+    "first_chapter": 978,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [
+      {
+        "id": "96ff175e-cf87-4310-83f6-4f4d0a459e2b",
+        "name": {
+          "en": "Beasts Pirates"
+        },
+        "is_active": true
+      }
+    ],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "0d3426fa-a63d-4067-91ef-3203a4add4e5",
+        "kind": "natural",
+        "name": {
+          "en": "Humans",
+          "jp": "人間族",
+          "romaji": "Ningen-zoku"
+        },
+        "slug": "humans"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.592854+00:00",
+    "id": "1ab4802c-fbeb-4bcb-82c7-a80c6bf8da00",
+    "name": {
+      "en": "Wolf",
+      "jp": "ウォルフ",
+      "romaji": "Worufu"
+    },
+    "age": null,
+    "status": "Alive",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/wolf.webp",
+    "extra_data": {
+      "occupation": "Gym Teacher",
+      "affiliation": "Walrus School",
+      "first_appearance": "Chapter 1142; Episode 1172"
+    },
+    "first_episode": 1172,
+    "canon": true,
+    "first_chapter": 1142,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [
+      {
+        "id": "22cfacb8-5516-4f1f-8256-de875d66967f",
+        "name": {
+          "en": "Walrus School"
+        },
+        "is_active": true
+      }
+    ],
+    "weapons": [],
+    "haki": [],
+    "races": []
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.592854+00:00",
+    "id": "1dcd2a8a-3f78-4bec-bbaa-a24bcfc95c2d",
+    "name": {
+      "en": "Vitan",
+      "jp": "ヴィタン"
+    },
+    "age": null,
+    "status": "Alive",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/vitan.webp",
+    "extra_data": {
+      "occupation": "Pirate; Captain",
+      "affiliation": "Whitebeard Pirates",
+      "first_appearance": "Chapter 553"
+    },
+    "first_episode": null,
+    "canon": true,
+    "first_chapter": 553,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [
+      {
+        "id": "9ac4b3bb-9dc5-4562-a63b-2b24d8772f28",
+        "name": {
+          "en": "Whitebeard Pirates"
+        },
+        "is_active": true
+      }
+    ],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "cf25879a-594f-406c-a473-9f34b58517d0",
+        "kind": "artificial",
+        "name": {
+          "en": "Cyborgs",
+          "jp": "サイボーグ",
+          "romaji": "Saibōgu"
+        },
+        "slug": "cyborgs"
+      },
+      {
+        "id": "0d3426fa-a63d-4067-91ef-3203a4add4e5",
+        "kind": "natural",
+        "name": {
+          "en": "Humans",
+          "jp": "人間族",
+          "romaji": "Ningen-zoku"
+        },
+        "slug": "humans"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.592854+00:00",
+    "id": "1f4a6a27-9505-4fc9-ad9a-be8925e2f801",
+    "name": {
+      "en": "Bao Huang",
+      "jp": "バオファン",
+      "romaji": "Baofan"
+    },
+    "age": null,
+    "status": "Alive",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/bao-huang.webp",
+    "extra_data": {
+      "occupation": "Shinuchi; Mary; Scheduler",
+      "affiliation": "Beasts Pirates",
+      "first_appearance": "Chapter 979; Episode 985"
+    },
+    "first_episode": 985,
+    "canon": true,
+    "first_chapter": 979,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [
+      {
+        "id": "96ff175e-cf87-4310-83f6-4f4d0a459e2b",
+        "name": {
+          "en": "Beasts Pirates"
+        },
+        "is_active": true
+      }
+    ],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "0d3426fa-a63d-4067-91ef-3203a4add4e5",
+        "kind": "natural",
+        "name": {
+          "en": "Humans",
+          "jp": "人間族",
+          "romaji": "Ningen-zoku"
+        },
+        "slug": "humans"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.592854+00:00",
+    "id": "22eeb373-e216-4f4e-b470-64064a870c26",
+    "name": {
+      "en": "Ahho Zurako",
+      "jp": "アッホ・ヅラコ",
+      "romaji": "Ahho Zurako"
+    },
+    "age": null,
+    "status": "Alive",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/ahho-zurako.webp",
+    "extra_data": {
+      "occupation": "Noble",
+      "affiliation": "Goa Kingdom (High Town)",
+      "first_appearance": "Chapter 587; Episode 501"
+    },
+    "first_episode": 501,
+    "canon": true,
+    "first_chapter": 587,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [
+      {
+        "id": "972f6e35-f30a-4890-bc43-dd6469f75361",
+        "name": {
+          "en": "Goa Kingdom"
+        },
+        "is_active": true
+      }
+    ],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "0d3426fa-a63d-4067-91ef-3203a4add4e5",
+        "kind": "natural",
+        "name": {
+          "en": "Humans",
+          "jp": "人間族",
+          "romaji": "Ningen-zoku"
+        },
+        "slug": "humans"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.592854+00:00",
+    "id": "2314c89c-cc25-4e6c-a8ce-3904da05cf22",
+    "name": {
+      "en": "Sukune",
+      "jp": "すくね",
+      "romaji": "Sukune"
+    },
+    "age": null,
+    "status": "Alive",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/sukune.webp",
+    "extra_data": {
+      "occupation": "Sumo Wrestler",
+      "first_appearance": "Chapter 1151 (cover)"
+    },
+    "first_episode": null,
+    "canon": true,
+    "first_chapter": 1151,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "0d3426fa-a63d-4067-91ef-3203a4add4e5",
+        "kind": "natural",
+        "name": {
+          "en": "Humans",
+          "jp": "人間族",
+          "romaji": "Ningen-zoku"
+        },
+        "slug": "humans"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.592854+00:00",
+    "id": "25446061-3d71-4f1e-8ec9-b7821c8876e4",
+    "name": {
+      "en": "Chihaya",
+      "jp": "千早"
+    },
+    "age": null,
+    "status": "Alive",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/chihaya.webp",
+    "extra_data": {
+      "occupation": "Student",
+      "first_appearance": "Chapter 919; Episode 909"
+    },
+    "first_episode": 909,
+    "canon": true,
+    "first_chapter": 919,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "0d3426fa-a63d-4067-91ef-3203a4add4e5",
+        "kind": "natural",
+        "name": {
+          "en": "Humans",
+          "jp": "人間族",
+          "romaji": "Ningen-zoku"
+        },
+        "slug": "humans"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.592854+00:00",
+    "id": "256debd8-6422-4086-adc0-16f7a910ce30",
+    "name": {
+      "en": "Ukon",
+      "jp": "右近",
+      "romaji": "Ukon"
+    },
+    "age": null,
+    "status": "Alive",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/ukon.webp",
+    "extra_data": {
+      "occupation": "Samurai",
+      "affiliation": "Kouzuki Family; Ninja-Pirate-Mink-Samurai Alliance",
+      "first_appearance": "Chapter 926; Episode 918"
+    },
+    "first_episode": 918,
+    "canon": true,
+    "first_chapter": 926,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [
+      {
+        "id": "d047bcf1-9765-40d8-803d-62a11f1d2160",
+        "name": {
+          "en": "Kouzuki Family"
+        },
+        "is_active": true
+      },
+      {
+        "id": "c9fcf42b-54a1-45e8-9e6c-694944a9af7b",
+        "name": {
+          "en": "Ninja-Pirate-Mink-Samurai Alliance"
+        },
+        "is_active": true
+      }
+    ],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "0d3426fa-a63d-4067-91ef-3203a4add4e5",
+        "kind": "natural",
+        "name": {
+          "en": "Humans",
+          "jp": "人間族",
+          "romaji": "Ningen-zoku"
+        },
+        "slug": "humans"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.592854+00:00",
+    "id": "2785a19a-d31d-4a1a-93c0-b69f9937b70d",
+    "name": {
+      "en": "Charlotte Mash",
+      "jp": "シャーロット・マッシュ",
+      "romaji": "Shārotto Masshu"
+    },
+    "age": 40,
+    "status": "Alive",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": {
+      "day": 16,
+      "label": {
+        "en": "December 16th"
+      },
+      "month": 12
+    },
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/charlotte-mash.webp",
+    "extra_data": {
+      "occupation": "Pirate Officer",
+      "affiliation": "Charlotte Family; Big Mom Pirates",
+      "first_appearance": "Chapter 865; Episode 831 (fantasy), Episode 834"
+    },
+    "first_episode": 831,
+    "canon": true,
+    "first_chapter": 865,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [
+      {
+        "id": "1951e6f3-e04c-43a3-91fc-0f6126379e76",
+        "name": {
+          "en": "Big Mom Pirates"
+        },
+        "is_active": true
+      },
+      {
+        "id": "f2124356-55f5-440a-8c84-4c087de53134",
+        "name": {
+          "en": "Charlotte Family"
+        },
+        "is_active": true
+      }
+    ],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "0d3426fa-a63d-4067-91ef-3203a4add4e5",
+        "kind": "natural",
+        "name": {
+          "en": "Humans",
+          "jp": "人間族",
+          "romaji": "Ningen-zoku"
+        },
+        "slug": "humans"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.592854+00:00",
+    "id": "27d725e3-f593-44af-9968-86db60a82bc2",
+    "name": {
+      "en": "Unigaro",
+      "jp": "ユニガロ",
+      "romaji": "Yunigaro"
+    },
+    "age": null,
+    "status": "Deceased",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/unigaro.webp",
+    "extra_data": {
+      "occupation": "Wild Zombie",
+      "affiliation": "Thriller Bark Pirates",
+      "first_appearance": "Chapter 445; Episode 340"
+    },
+    "first_episode": 340,
+    "canon": true,
+    "first_chapter": 445,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [
+      {
+        "id": "a7a9334f-26e6-4fe5-9ec0-270254d72d32",
+        "name": {
+          "en": "Thriller Bark Pirates"
+        },
+        "is_active": true
+      }
+    ],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "86be5a64-e5c2-40ee-bf85-b539da51cec9",
+        "kind": "artificial",
+        "name": {
+          "en": "Zombies",
+          "jp": "ゾンビ",
+          "romaji": "Zonbi"
+        },
+        "slug": "zombies"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.592854+00:00",
+    "id": "29a89377-b85b-4d80-9ab3-9157c57d7d5b",
+    "name": {
+      "en": "Bellett",
+      "jp": "ベレット",
+      "romaji": "Beretto"
+    },
+    "age": null,
+    "status": "Alive",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/bellett.webp",
+    "extra_data": {
+      "occupation": "Pirate; Prince (former)",
+      "affiliation": "Unnamed kingdom (former)",
+      "first_appearance": "Chapter 537; Episode 439"
+    },
+    "first_episode": 439,
+    "canon": true,
+    "first_chapter": 537,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "0d3426fa-a63d-4067-91ef-3203a4add4e5",
+        "kind": "natural",
+        "name": {
+          "en": "Humans",
+          "jp": "人間族",
+          "romaji": "Ningen-zoku"
+        },
+        "slug": "humans"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.592854+00:00",
+    "id": "29e5c28d-279e-4784-9ffc-0d38013f80b7",
+    "name": {
+      "en": "Brocca",
+      "jp": "ブロッカ",
+      "romaji": "Burokka"
+    },
+    "age": null,
+    "status": "Alive",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/brocca.webp",
+    "extra_data": {
+      "occupation": "Pirate; Captain",
+      "affiliation": "Whitebeard Pirates",
+      "first_appearance": "Chapter 561; Episode 470"
+    },
+    "first_episode": 470,
+    "canon": true,
+    "first_chapter": 561,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [
+      {
+        "id": "9ac4b3bb-9dc5-4562-a63b-2b24d8772f28",
+        "name": {
+          "en": "Whitebeard Pirates"
+        },
+        "is_active": true
+      }
+    ],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "0d3426fa-a63d-4067-91ef-3203a4add4e5",
+        "kind": "natural",
+        "name": {
+          "en": "Humans",
+          "jp": "人間族",
+          "romaji": "Ningen-zoku"
+        },
+        "slug": "humans"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.592854+00:00",
+    "id": "2b2a448d-20ef-4d03-a72c-0fa23db56fb4",
+    "name": {
+      "en": "Zadie",
+      "jp": "ゼイディー",
+      "romaji": "Zeidī"
+    },
+    "age": null,
+    "status": "Deceased",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/zadie.webp",
+    "extra_data": {
+      "occupation": "Archaeologist",
+      "affiliation": "Ohara Archaeologists",
+      "first_appearance": "Chapter 391; Episode 275"
+    },
+    "first_episode": 275,
+    "canon": true,
+    "first_chapter": 391,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "0d3426fa-a63d-4067-91ef-3203a4add4e5",
+        "kind": "natural",
+        "name": {
+          "en": "Humans",
+          "jp": "人間族",
+          "romaji": "Ningen-zoku"
+        },
+        "slug": "humans"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.592854+00:00",
+    "id": "2bc2baf0-0828-47d1-a765-edc740a19bd5",
+    "name": {
+      "en": "Tsunagoro",
+      "jp": "綱ゴロー",
+      "romaji": "Tsunagorō"
+    },
+    "age": null,
+    "status": "Alive",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/tsunagoro.webp",
+    "extra_data": {
+      "epithet": "\"Broken Hat Tsunagoro\"",
+      "occupation": "Yakuza boss; Prisoner (former); Samurai",
+      "affiliation": "Ninja-Pirate-Mink-Samurai Alliance (disbanded)",
+      "first_appearance": "Chapter 947; Episode 946"
+    },
+    "first_episode": 946,
+    "canon": true,
+    "first_chapter": 947,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [
+      {
+        "id": "c9fcf42b-54a1-45e8-9e6c-694944a9af7b",
+        "name": {
+          "en": "Ninja-Pirate-Mink-Samurai Alliance"
+        },
+        "is_active": false
+      }
+    ],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "0d3426fa-a63d-4067-91ef-3203a4add4e5",
+        "kind": "natural",
+        "name": {
+          "en": "Humans",
+          "jp": "人間族",
+          "romaji": "Ningen-zoku"
+        },
+        "slug": "humans"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.592854+00:00",
+    "id": "3111a777-3e59-476d-aa80-7c402f2d84c7",
+    "name": {
+      "en": "Tomozo",
+      "jp": "友ぞう",
+      "romaji": "Tomozō"
+    },
+    "age": null,
+    "status": "Unknown",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/tomozo.webp",
+    "extra_data": {
+      "occupation": "Shopkeeper",
+      "first_appearance": "Chapter 960; Episode 960"
+    },
+    "first_episode": 960,
+    "canon": true,
+    "first_chapter": 960,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "0d3426fa-a63d-4067-91ef-3203a4add4e5",
+        "kind": "natural",
+        "name": {
+          "en": "Humans",
+          "jp": "人間族",
+          "romaji": "Ningen-zoku"
+        },
+        "slug": "humans"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.592854+00:00",
+    "id": "3155aef2-cc6f-40d1-a04d-e94a786bbb3a",
+    "name": {
+      "en": "Yokozuna",
+      "jp": "ヨコヅナ",
+      "romaji": "Yokozuna"
+    },
+    "age": null,
+    "status": "Alive",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/yokozuna.webp",
+    "extra_data": {
+      "affiliation": "Tom's Workers (former)",
+      "first_appearance": "Chapter 322; Episode 228"
+    },
+    "first_episode": 228,
+    "canon": true,
+    "first_chapter": 322,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [
+      {
+        "id": "98e52f98-8cdd-4e4a-a9a0-3bb961281284",
+        "name": {
+          "en": "Tom's Workers"
+        },
+        "is_active": false
+      }
+    ],
+    "weapons": [],
+    "haki": [],
+    "races": []
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.592854+00:00",
+    "id": "31f9caf7-02fb-44a8-8898-e1e14c043023",
+    "name": {
+      "en": "Zucca",
+      "jp": "ズッカ",
+      "romaji": "Zukka"
+    },
+    "age": null,
+    "status": "Alive",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/zucca.webp",
+    "extra_data": {
+      "occupation": "Pirate; Captain",
+      "affiliation": "Ally of the Whitebeard Pirates",
+      "first_appearance": "Chapter 564; Episode 489"
+    },
+    "first_episode": 489,
+    "canon": true,
+    "first_chapter": 564,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [
+      {
+        "id": "9ac4b3bb-9dc5-4562-a63b-2b24d8772f28",
+        "name": {
+          "en": "Whitebeard Pirates"
+        },
+        "is_active": true
+      }
+    ],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "0d3426fa-a63d-4067-91ef-3203a4add4e5",
+        "kind": "natural",
+        "name": {
+          "en": "Humans",
+          "jp": "人間族",
+          "romaji": "Ningen-zoku"
+        },
+        "slug": "humans"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.592854+00:00",
+    "id": "33921c8a-2b2e-4ed4-bd1f-bf81c4d4d194",
+    "name": {
+      "en": "Thormann",
+      "jp": "トールマン",
+      "romaji": "Tōruman"
+    },
+    "age": null,
+    "status": "Alive",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/thormann.webp",
+    "extra_data": {
+      "occupation": "Pirate",
+      "affiliation": "Giant Warrior Pirates",
+      "first_appearance": "Chapter 1117; Episode 1150"
+    },
+    "first_episode": 1150,
+    "canon": true,
+    "first_chapter": 1117,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [
+      {
+        "id": "923b2d60-3b49-4ad2-81f1-5f724a9327cb",
+        "name": {
+          "en": "Giant Warrior Pirates"
+        },
+        "is_active": true
+      }
+    ],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "2bd68e2d-646a-4ea7-bd03-6941bcb5de5b",
+        "kind": "artificial",
+        "name": {
+          "en": "Demons",
+          "jp": "悪魔",
+          "romaji": "Akuma"
+        },
+        "slug": "demons"
+      },
+      {
+        "id": "d119e026-ae94-4b60-b5d4-f9adeeb9a9ea",
+        "kind": "natural",
+        "name": {
+          "en": "Giants",
+          "jp": "巨人族",
+          "romaji": "Kyojin-zoku"
+        },
+        "slug": "giants"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.592854+00:00",
+    "id": "349b2fcd-01bc-4dd6-abac-1b92fefa5ba3",
+    "name": {
+      "en": "Usagihebi",
+      "jp": "うさぎヘビ",
+      "romaji": "Usagihebi"
+    },
+    "age": null,
+    "status": "Alive",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/usagihebi.webp",
+    "extra_data": {
+      "affiliation": "Animals of the Island of Rare Animals",
+      "first_appearance": "Chapter 22; Episode 18"
+    },
+    "first_episode": 18,
+    "canon": true,
+    "first_chapter": 22,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [],
+    "weapons": [],
+    "haki": [],
+    "races": []
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.592854+00:00",
+    "id": "3d3e1339-60b5-4ef3-b17d-f5cdead36775",
+    "name": {
+      "en": "Amazon",
+      "jp": "アマゾン",
+      "romaji": "Amazon"
+    },
+    "age": 77,
+    "status": "Alive",
+    "height": 120,
+    "blood_type": "X",
+    "birthday": {
+      "day": 4,
+      "label": {
+        "en": "August 4th"
+      },
+      "month": 8
+    },
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/amazon.webp",
+    "extra_data": {
+      "origin": "Sky Islands (Skypiea)",
+      "occupation": "Heaven's Gate Inspector (former); Ticket Saleswoman",
+      "affiliation": "Wagomuland",
+      "first_appearance": "Chapter 238; Episode 153"
+    },
+    "first_episode": 153,
+    "canon": true,
+    "first_chapter": 238,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [
+      {
+        "id": "cb29772b-adb5-4af0-b828-7ea48ff4c36a",
+        "name": {
+          "en": "Wagomuland"
+        },
+        "is_active": true
+      }
+    ],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "cbf40015-765b-4631-94b1-c8baa5596ce3",
+        "kind": "natural",
+        "name": {
+          "en": "Sky Island Residents",
+          "jp": "空島の住人",
+          "romaji": "Sorajima no Jūnin"
+        },
+        "slug": "sky-island-residents"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.592854+00:00",
+    "id": "3fffde5d-85f3-486c-b613-23cee7e96fda",
+    "name": {
+      "en": "Yokan",
+      "jp": "ようかん",
+      "romaji": "Yōkan"
+    },
+    "age": null,
+    "status": "Alive",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/yokan.webp",
+    "extra_data": {
+      "occupation": "Doctor",
+      "first_appearance": "Chapter 915; Episode 902"
+    },
+    "first_episode": 902,
+    "canon": true,
+    "first_chapter": 915,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "0d3426fa-a63d-4067-91ef-3203a4add4e5",
+        "kind": "natural",
+        "name": {
+          "en": "Humans",
+          "jp": "人間族",
+          "romaji": "Ningen-zoku"
+        },
+        "slug": "humans"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.592854+00:00",
+    "id": "40e2ac50-094b-4518-aab1-c0e4af3334c1",
+    "name": {
+      "en": "Uwattsura",
+      "jp": "ウワッツラー",
+      "romaji": "Uwattsurā"
+    },
+    "age": null,
+    "status": "Alive",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/uwattsura.webp",
+    "extra_data": {
+      "occupation": "Waiter; Prisoner Mine Chief Guard",
+      "affiliation": "Beasts Pirates",
+      "first_appearance": "Chapter 936; Episode 932"
+    },
+    "first_episode": 932,
+    "canon": true,
+    "first_chapter": 936,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [
+      {
+        "id": "96ff175e-cf87-4310-83f6-4f4d0a459e2b",
+        "name": {
+          "en": "Beasts Pirates"
+        },
+        "is_active": true
+      }
+    ],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "0d3426fa-a63d-4067-91ef-3203a4add4e5",
+        "kind": "natural",
+        "name": {
+          "en": "Humans",
+          "jp": "人間族",
+          "romaji": "Ningen-zoku"
+        },
+        "slug": "humans"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.592854+00:00",
+    "id": "4332ea7c-808e-45a2-9b83-fee3a8216d15",
+    "name": {
+      "en": "Ban Dedessinée",
+      "jp": "バン・ドデシネ",
+      "romaji": "Ban Dodeshine"
+    },
+    "age": null,
+    "status": "Alive",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/ban-dedessinee.webp",
+    "extra_data": {
+      "origin": "East Blue",
+      "occupation": "Queen of the Frauce Kingdom",
+      "affiliation": "Levely",
+      "first_appearance": "Chapter 823; Episode 777"
+    },
+    "first_episode": 777,
+    "canon": true,
+    "first_chapter": 823,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "0d3426fa-a63d-4067-91ef-3203a4add4e5",
+        "kind": "natural",
+        "name": {
+          "en": "Humans",
+          "jp": "人間族",
+          "romaji": "Ningen-zoku"
+        },
+        "slug": "humans"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.592854+00:00",
+    "id": "481af0dc-6991-4c55-a46f-70cfc146abfa",
+    "name": {
+      "en": "Waruno Furishiro",
+      "jp": "割野フリ四郎",
+      "romaji": "Waruno Furishirō"
+    },
+    "age": null,
+    "status": "Alive",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/waruno-furishiro.webp",
+    "extra_data": {
+      "first_appearance": "Chapter 926; Episode 918"
+    },
+    "first_episode": 918,
+    "canon": true,
+    "first_chapter": 926,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "0d3426fa-a63d-4067-91ef-3203a4add4e5",
+        "kind": "natural",
+        "name": {
+          "en": "Humans",
+          "jp": "人間族",
+          "romaji": "Ningen-zoku"
+        },
+        "slug": "humans"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.592854+00:00",
+    "id": "52716892-bed8-473f-b9b4-1e72dcaab5a8",
+    "name": {
+      "en": "Bishonure-Onna",
+      "jp": "びしょ濡れ女",
+      "romaji": "Bishonure-Onna"
+    },
+    "age": null,
+    "status": "Alive",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/bishonure-onna.webp",
+    "extra_data": {
+      "occupation": "Gifter",
+      "affiliation": "Beasts Pirates",
+      "first_appearance": "Chapter 998; Episode 1013"
+    },
+    "first_episode": 1013,
+    "canon": true,
+    "first_chapter": 998,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [
+      {
+        "id": "96ff175e-cf87-4310-83f6-4f4d0a459e2b",
+        "name": {
+          "en": "Beasts Pirates"
+        },
+        "is_active": true
+      }
+    ],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "0d3426fa-a63d-4067-91ef-3203a4add4e5",
+        "kind": "natural",
+        "name": {
+          "en": "Humans",
+          "jp": "人間族",
+          "romaji": "Ningen-zoku"
+        },
+        "slug": "humans"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.592854+00:00",
+    "id": "5c79d018-05c5-4610-82b9-e3859b361842",
+    "name": {
+      "en": "Yeti Cool Brothers",
+      "jp": "イエティ COOL BROTHERS",
+      "romaji": "Ieti Kūru Burazāzu"
+    },
+    "age": 25,
+    "status": "Unknown",
+    "height": 4250,
+    "blood_type": "S",
+    "birthday": {
+      "day": 11,
+      "label": {
+        "en": "December 11th"
+      },
+      "month": 12
+    },
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/yeti-cool-brothers.webp",
+    "extra_data": {
+      "origin": "Grand Line",
+      "epithet": "\"Killers of the Snowy Mountain\"",
+      "occupation": "Mercenaries; Assassins; Snipers",
+      "affiliation": "Caesar Clown (former)",
+      "first_appearance": "Chapter 665; Episode 591"
+    },
+    "first_episode": 591,
+    "canon": true,
+    "first_chapter": 665,
+    "source": null,
+    "bounties": [
+      {
+        "id": "4c069216-2b92-460e-aade-98d4545f5aed",
+        "amount": 20000000,
+        "is_active": true,
+        "created_at": "2026-11-02T04:27:03.263482+00:00",
+        "character_id": "5c79d018-05c5-4610-82b9-e3859b361842"
+      }
+    ],
+    "devil_fruits": [],
+    "affiliations": [
+      {
+        "id": "29bcbc0e-027f-4651-b2d7-f6b965cd6753",
+        "name": {
+          "en": "Caesar Clown"
+        },
+        "is_active": false
+      }
+    ],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "d119e026-ae94-4b60-b5d4-f9adeeb9a9ea",
+        "kind": "natural",
+        "name": {
+          "en": "Giants",
+          "jp": "巨人族",
+          "romaji": "Kyojin-zoku"
+        },
+        "slug": "giants"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.592854+00:00",
+    "id": "5e60833f-74ce-4edb-8014-bebaa2b7afcc",
+    "name": {
+      "en": "Charlotte Angel",
+      "jp": "シャーロット・エンゼル",
+      "romaji": "Shārotto Enzeru"
+    },
+    "age": 45,
+    "status": "Alive",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": {
+      "day": 28,
+      "label": {
+        "en": "February 28th"
+      },
+      "month": 2
+    },
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/charlotte-angel.webp",
+    "extra_data": {
+      "origin": "Grand Line (On a boat)",
+      "occupation": "Pirate Officer",
+      "affiliation": "Charlotte Family; Big Mom Pirates",
+      "first_appearance": "Chapter 860; Episode 830"
+    },
+    "first_episode": 830,
+    "canon": true,
+    "first_chapter": 860,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [
+      {
+        "id": "1951e6f3-e04c-43a3-91fc-0f6126379e76",
+        "name": {
+          "en": "Big Mom Pirates"
+        },
+        "is_active": true
+      },
+      {
+        "id": "f2124356-55f5-440a-8c84-4c087de53134",
+        "name": {
+          "en": "Charlotte Family"
+        },
+        "is_active": true
+      }
+    ],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "0d3426fa-a63d-4067-91ef-3203a4add4e5",
+        "kind": "natural",
+        "name": {
+          "en": "Humans",
+          "jp": "人間族",
+          "romaji": "Ningen-zoku"
+        },
+        "slug": "humans"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.592854+00:00",
+    "id": "5fb00366-edc3-4851-a841-04c117d364c0",
+    "name": {
+      "en": "Ahiru",
+      "jp": "あひる"
+    },
+    "age": null,
+    "status": "Alive",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/ahiru.webp",
+    "extra_data": {
+      "occupation": "East Army Deputy Commander",
+      "affiliation": "Revolutionary Army",
+      "first_appearance": "Chapter 905; Episode 883"
+    },
+    "first_episode": 883,
+    "canon": true,
+    "first_chapter": 905,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [
+      {
+        "id": "27700ecf-5fc2-4626-9218-7d3bad7436c7",
+        "name": {
+          "en": "Revolutionary Army"
+        },
+        "is_active": true
+      }
+    ],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "cf25879a-594f-406c-a473-9f34b58517d0",
+        "kind": "artificial",
+        "name": {
+          "en": "Cyborgs",
+          "jp": "サイボーグ",
+          "romaji": "Saibōgu"
+        },
+        "slug": "cyborgs"
+      },
+      {
+        "id": "0d3426fa-a63d-4067-91ef-3203a4add4e5",
+        "kind": "natural",
+        "name": {
+          "en": "Humans",
+          "jp": "人間族",
+          "romaji": "Ningen-zoku"
+        },
+        "slug": "humans"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.592854+00:00",
+    "id": "61bf27b8-da73-4bf7-bb15-9cd704682487",
+    "name": {
+      "en": "Acilia",
+      "jp": "アキリア",
+      "romaji": "Akiria"
+    },
+    "age": null,
+    "status": "Alive",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/acilia.webp",
+    "extra_data": {
+      "occupation": "Gladiator",
+      "affiliation": "Corrida Colosseum",
+      "first_appearance": "Chapter 706; Episode 654"
+    },
+    "first_episode": 654,
+    "canon": true,
+    "first_chapter": 706,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [
+      {
+        "id": "c22deaaf-1b93-4377-9709-9ce599e0fcf1",
+        "name": {
+          "en": "Corrida Colosseum"
+        },
+        "is_active": true
+      }
+    ],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "0d3426fa-a63d-4067-91ef-3203a4add4e5",
+        "kind": "natural",
+        "name": {
+          "en": "Humans",
+          "jp": "人間族",
+          "romaji": "Ningen-zoku"
+        },
+        "slug": "humans"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.592854+00:00",
+    "id": "62e65576-7bce-40e9-94ed-5b63352fb9ca",
+    "name": {
+      "en": "Zabo",
+      "jp": "ザボー",
+      "romaji": "Zabō"
+    },
+    "age": null,
+    "status": "Deceased",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/zabo.webp",
+    "extra_data": {
+      "first_appearance": "Chapter 241; Episode 155"
+    },
+    "first_episode": 155,
+    "canon": true,
+    "first_chapter": 241,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "0d3426fa-a63d-4067-91ef-3203a4add4e5",
+        "kind": "natural",
+        "name": {
+          "en": "Humans",
+          "jp": "人間族",
+          "romaji": "Ningen-zoku"
+        },
+        "slug": "humans"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.592854+00:00",
+    "id": "67b4d88b-9af4-46aa-9306-248b99ddbad5",
+    "name": {
+      "en": "Ally",
+      "jp": "アリー",
+      "romaji": "Arī"
+    },
+    "age": null,
+    "status": "Alive",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/ally.webp",
+    "extra_data": {
+      "first_appearance": "Chapter 658; Episode 583"
+    },
+    "first_episode": 583,
+    "canon": true,
+    "first_chapter": 658,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "0d3426fa-a63d-4067-91ef-3203a4add4e5",
+        "kind": "natural",
+        "name": {
+          "en": "Humans",
+          "jp": "人間族",
+          "romaji": "Ningen-zoku"
+        },
+        "slug": "humans"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.592854+00:00",
+    "id": "698eb93b-f5a6-484c-8019-cac317636be1",
+    "name": {
+      "en": "Caimanlady",
+      "jp": "カイマンレディ",
+      "romaji": "Kaiman Redi"
+    },
+    "age": null,
+    "status": "Alive",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/caimanlady.webp",
+    "extra_data": {
+      "occupation": "Gifter; Mary",
+      "affiliation": "Beasts Pirates",
+      "first_appearance": "Chapter 1004; Episode 1020"
+    },
+    "first_episode": 1020,
+    "canon": true,
+    "first_chapter": 1004,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [
+      {
+        "id": "96ff175e-cf87-4310-83f6-4f4d0a459e2b",
+        "name": {
+          "en": "Beasts Pirates"
+        },
+        "is_active": true
+      }
+    ],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "0d3426fa-a63d-4067-91ef-3203a4add4e5",
+        "kind": "natural",
+        "name": {
+          "en": "Humans",
+          "jp": "人間族",
+          "romaji": "Ningen-zoku"
+        },
+        "slug": "humans"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.592854+00:00",
+    "id": "6b574d77-a54b-4e20-9fd6-b2a23c3413ae",
+    "name": {
+      "en": "Charlotte Panna",
+      "jp": "シャーロット・パンナ",
+      "romaji": "Shārotto Panna"
+    },
+    "age": 21,
+    "status": "Alive",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/charlotte-panna.webp",
+    "extra_data": {
+      "occupation": "Pirate Officer",
+      "affiliation": "Charlotte Family; Big Mom Pirates",
+      "first_appearance": "Chapter 897"
+    },
+    "first_episode": null,
+    "canon": true,
+    "first_chapter": 897,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [
+      {
+        "id": "1951e6f3-e04c-43a3-91fc-0f6126379e76",
+        "name": {
+          "en": "Big Mom Pirates"
+        },
+        "is_active": true
+      },
+      {
+        "id": "f2124356-55f5-440a-8c84-4c087de53134",
+        "name": {
+          "en": "Charlotte Family"
+        },
+        "is_active": true
+      }
+    ],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "0d3426fa-a63d-4067-91ef-3203a4add4e5",
+        "kind": "natural",
+        "name": {
+          "en": "Humans",
+          "jp": "人間族",
+          "romaji": "Ningen-zoku"
+        },
+        "slug": "humans"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.592854+00:00",
+    "id": "6befb466-aa27-4ccd-8e9b-57b10de4c01a",
+    "name": {
+      "en": "Ultraking",
+      "jp": "ウルトラキング",
+      "romaji": "Urutorakingu"
+    },
+    "age": null,
+    "status": "Alive",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/ultraking.webp",
+    "extra_data": {
+      "occupation": "Assistant-Manager",
+      "affiliation": "Rain Dinners",
+      "first_appearance": "Chapter 169; Episode 106"
+    },
+    "first_episode": 106,
+    "canon": true,
+    "first_chapter": 169,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "0d3426fa-a63d-4067-91ef-3203a4add4e5",
+        "kind": "natural",
+        "name": {
+          "en": "Humans",
+          "jp": "人間族",
+          "romaji": "Ningen-zoku"
+        },
+        "slug": "humans"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.592854+00:00",
+    "id": "71041457-b59a-4988-8eeb-16b8581d1f19",
+    "name": {
+      "en": "Urbain",
+      "jp": "ユルバンさん",
+      "romaji": "Yuruban-san"
+    },
+    "age": null,
+    "status": "Alive",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/urbain.webp",
+    "extra_data": {
+      "first_appearance": "Chapter 964; Episode 964"
+    },
+    "first_episode": 964,
+    "canon": true,
+    "first_chapter": 964,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "d119e026-ae94-4b60-b5d4-f9adeeb9a9ea",
+        "kind": "natural",
+        "name": {
+          "en": "Giants",
+          "jp": "巨人族",
+          "romaji": "Kyojin-zoku"
+        },
+        "slug": "giants"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.592854+00:00",
+    "id": "7856c7cb-8d5a-421a-a390-8f9d580e6965",
+    "name": {
+      "en": "Ageha Woman",
+      "jp": "AGEHAウーマン",
+      "romaji": "Ageha Ūman"
+    },
+    "age": null,
+    "status": "Alive",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/ageha-woman.webp",
+    "extra_data": {
+      "occupation": "Gifter",
+      "affiliation": "Beasts Pirates",
+      "first_appearance": "Chapter 959; Episode 960"
+    },
+    "first_episode": 960,
+    "canon": true,
+    "first_chapter": 959,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [
+      {
+        "id": "96ff175e-cf87-4310-83f6-4f4d0a459e2b",
+        "name": {
+          "en": "Beasts Pirates"
+        },
+        "is_active": true
+      }
+    ],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "0d3426fa-a63d-4067-91ef-3203a4add4e5",
+        "kind": "natural",
+        "name": {
+          "en": "Humans",
+          "jp": "人間族",
+          "romaji": "Ningen-zoku"
+        },
+        "slug": "humans"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.592854+00:00",
+    "id": "7bb8c5e7-0cfa-4f13-90c1-5aa200b19218",
+    "name": {
+      "en": "Ubau",
+      "jp": "ウバウ",
+      "romaji": "Ubau"
+    },
+    "age": null,
+    "status": "Deceased",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/ubau.webp",
+    "extra_data": {
+      "origin": "Sky Islands (Skypiea)",
+      "occupation": "God of Skypiea",
+      "first_appearance": "Chapter 292; Episode 189"
+    },
+    "first_episode": 189,
+    "canon": true,
+    "first_chapter": 292,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "cbf40015-765b-4631-94b1-c8baa5596ce3",
+        "kind": "natural",
+        "name": {
+          "en": "Sky Island Residents",
+          "jp": "空島の住人",
+          "romaji": "Sorajima no Jūnin"
+        },
+        "slug": "sky-island-residents"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.592854+00:00",
+    "id": "7c631fdd-2cbf-4a5d-b78b-00e3b43760db",
+    "name": {
+      "en": "Cho",
+      "jp": "お蝶",
+      "romaji": "O-Chō"
+    },
+    "age": null,
+    "status": "Alive",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/cho.webp",
+    "extra_data": {
+      "epithet": "\"Moonflower O-Cho\"",
+      "occupation": "Yakuza Boss; Prisoner (former); Samurai",
+      "affiliation": "Ninja-Pirate-Mink-Samurai Alliance (disbanded)",
+      "first_appearance": "Chapter 952; Episode 946"
+    },
+    "first_episode": 946,
+    "canon": true,
+    "first_chapter": 952,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [
+      {
+        "id": "c9fcf42b-54a1-45e8-9e6c-694944a9af7b",
+        "name": {
+          "en": "Ninja-Pirate-Mink-Samurai Alliance"
+        },
+        "is_active": false
+      }
+    ],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "0d3426fa-a63d-4067-91ef-3203a4add4e5",
+        "kind": "natural",
+        "name": {
+          "en": "Humans",
+          "jp": "人間族",
+          "romaji": "Ningen-zoku"
+        },
+        "slug": "humans"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.592854+00:00",
+    "id": "7f1b53d9-4e4e-4de3-b105-bf9bfa70db67",
+    "name": {
+      "en": "Charlotte Fuyumeg",
+      "jp": "シャーロット・フユメグ",
+      "romaji": "Shārotto Fuyumegu"
+    },
+    "age": 18,
+    "status": "Alive",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": {
+      "day": 2,
+      "label": {
+        "en": "December 2nd"
+      },
+      "month": 12
+    },
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/charlotte-fuyumeg.webp",
+    "extra_data": {
+      "occupation": "Pirate; Officer",
+      "affiliation": "Charlotte Family (Charlotte Decuplets); Big Mom Pirates",
+      "first_appearance": "Chapter 894; Episode 869"
+    },
+    "first_episode": 869,
+    "canon": true,
+    "first_chapter": 894,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [
+      {
+        "id": "1951e6f3-e04c-43a3-91fc-0f6126379e76",
+        "name": {
+          "en": "Big Mom Pirates"
+        },
+        "is_active": true
+      },
+      {
+        "id": "f2124356-55f5-440a-8c84-4c087de53134",
+        "name": {
+          "en": "Charlotte Family"
+        },
+        "is_active": true
+      }
+    ],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "0d3426fa-a63d-4067-91ef-3203a4add4e5",
+        "kind": "natural",
+        "name": {
+          "en": "Humans",
+          "jp": "人間族",
+          "romaji": "Ningen-zoku"
+        },
+        "slug": "humans"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.592854+00:00",
+    "id": "85203607-6d07-419d-9566-a49912e25195",
+    "name": {
+      "en": "Tsurube",
+      "jp": "ツル兵衛",
+      "romaji": "Tsurubē"
+    },
+    "age": null,
+    "status": "Deceased",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/tsurube.webp",
+    "extra_data": {
+      "epithet": "\"Careless Tsurube\"",
+      "occupation": "Retainer",
+      "affiliation": "Kurozumi Family",
+      "first_appearance": "Chapter 971; Episode 972"
+    },
+    "first_episode": 972,
+    "canon": true,
+    "first_chapter": 971,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [
+      {
+        "id": "8c80d9d6-f731-492b-8455-e3427ac91498",
+        "name": {
+          "en": "Kurozumi Family"
+        },
+        "is_active": true
+      }
+    ],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "0d3426fa-a63d-4067-91ef-3203a4add4e5",
+        "kind": "natural",
+        "name": {
+          "en": "Humans",
+          "jp": "人間族",
+          "romaji": "Ningen-zoku"
+        },
+        "slug": "humans"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.592854+00:00",
+    "id": "85aac94f-c9b2-4260-92c2-3394eee5716b",
+    "name": {
+      "en": "Charlotte Melise",
+      "jp": "シャーロット・メリゼ",
+      "romaji": "Shārotto Merize"
+    },
+    "age": 33,
+    "status": "Alive",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/charlotte-melise.webp",
+    "extra_data": {
+      "occupation": "Pirate Officer",
+      "affiliation": "Charlotte Family; Big Mom Pirates",
+      "first_appearance": "Chapter 854"
+    },
+    "first_episode": null,
+    "canon": true,
+    "first_chapter": 854,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [
+      {
+        "id": "1951e6f3-e04c-43a3-91fc-0f6126379e76",
+        "name": {
+          "en": "Big Mom Pirates"
+        },
+        "is_active": true
+      },
+      {
+        "id": "f2124356-55f5-440a-8c84-4c087de53134",
+        "name": {
+          "en": "Charlotte Family"
+        },
+        "is_active": true
+      }
+    ],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "0d3426fa-a63d-4067-91ef-3203a4add4e5",
+        "kind": "natural",
+        "name": {
+          "en": "Humans",
+          "jp": "人間族",
+          "romaji": "Ningen-zoku"
+        },
+        "slug": "humans"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.592854+00:00",
+    "id": "87f6f0bc-a9cf-4022-b053-af603ec7d39b",
+    "name": {
+      "en": "Ange",
+      "jp": "アンジェ",
+      "romaji": "Anje"
+    },
+    "age": null,
+    "status": "Alive",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/ange.webp",
+    "extra_data": {
+      "occupation": "Language Teacher; Librarian; Saul's Assistant",
+      "affiliation": "Walrus School",
+      "first_appearance": "Chapter 1131; Episode 1161"
+    },
+    "first_episode": 1161,
+    "canon": true,
+    "first_chapter": 1131,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [
+      {
+        "id": "22cfacb8-5516-4f1f-8256-de875d66967f",
+        "name": {
+          "en": "Walrus School"
+        },
+        "is_active": true
+      }
+    ],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "d119e026-ae94-4b60-b5d4-f9adeeb9a9ea",
+        "kind": "natural",
+        "name": {
+          "en": "Giants",
+          "jp": "巨人族",
+          "romaji": "Kyojin-zoku"
+        },
+        "slug": "giants"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.592854+00:00",
+    "id": "8be0beb2-70f3-42d5-b90f-796ee8cecb52",
+    "name": {
+      "en": "Uzuki Tempura",
+      "jp": "雨月天ぷら",
+      "romaji": "Uzuki Tenpura"
+    },
+    "age": 45,
+    "status": "Deceased",
+    "height": 334,
+    "blood_type": "X",
+    "birthday": {
+      "day": 23,
+      "label": {
+        "en": "July 23rd"
+      },
+      "month": 7
+    },
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/uzuki-tempura.webp",
+    "extra_data": {
+      "origin": "Grand Line (Wano Country)",
+      "occupation": "Samurai; Daimyo of Udon",
+      "affiliation": "Uzuki Family",
+      "first_appearance": "Chapter 1024; Episode 1048"
+    },
+    "first_episode": 1048,
+    "canon": true,
+    "first_chapter": 1024,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "0d3426fa-a63d-4067-91ef-3203a4add4e5",
+        "kind": "natural",
+        "name": {
+          "en": "Humans",
+          "jp": "人間族",
+          "romaji": "Ningen-zoku"
+        },
+        "slug": "humans"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-11-02T04:27:02.592854+00:00",
+    "id": "9125d6f9-b69b-4dfd-b07a-ad0ae3812c65",
+    "name": {
+      "en": "Adele",
+      "jp": "アデル",
+      "romaji": "Aderu"
+    },
+    "age": null,
+    "status": "Alive",
+    "height": null,
+    "blood_type": "Unknown",
+    "birthday": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/adele.webp",
+    "extra_data": {
+      "origin": "Grand Line (Ryugu Kingdom)",
+      "occupation": "Dancer",
+      "affiliation": "Mermaid Cafe Dancers",
+      "first_appearance": "Chapter 608; Episode 527"
+    },
+    "first_episode": 527,
+    "canon": true,
+    "first_chapter": 608,
+    "source": null,
+    "bounties": [],
+    "devil_fruits": [],
+    "affiliations": [],
+    "weapons": [],
+    "haki": [],
+    "races": [
+      {
+        "id": "a60da43d-0429-49af-a6c4-6c138c083ac0",
+        "kind": "natural",
+        "name": {
+          "en": "Merfolk",
+          "jp": "人魚",
+          "romaji": "Ningyo"
+        },
+        "slug": "merfolk"
+      }
+    ]
+  }
+]

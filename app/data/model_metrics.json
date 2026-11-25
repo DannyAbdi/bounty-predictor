@@ -1,0 +1,71 @@
+{
+    "model_version": "1.0",
+    "development_characters": 101,
+    "test_characters": 26,
+    "development_cv": {
+        "MAE": 347329851.6430647,
+        "RMSE": 583684494.0034026,
+        "Median AE": 186005542.06521338,
+        "R2": 0.7749805567371952,
+        "RMSLE": 4.222927418355295,
+        "Median APE (%)": 65.53363836534984,
+        "Within 10%": 8.91089108910891,
+        "Within 25%": 20.792079207920793,
+        "Within 50%": 36.633663366336634,
+        "Zero Predictions": 5
+    },
+    "held_out_test": {
+        "MAE": 340049997.35583264,
+        "RMSE": 594889593.4824423,
+        "Median AE": 123683925.66674197,
+        "R2": 0.3783778227861714,
+        "RMSLE": 4.190959137222424,
+        "Median APE (%)": 85.61091949035958,
+        "Within 10%": 7.6923076923076925,
+        "Within 25%": 15.384615384615385,
+        "Within 50%": 26.923076923076923,
+        "Zero Predictions": 1
+    },
+    "held_out_median_baseline": {
+        "MAE": 477396153.84615386,
+        "RMSE": 782645411.6549941,
+        "Median AE": 256500000.0,
+        "R2": -0.07592957002999756,
+        "RMSLE": 2.0431047900838046,
+        "Median APE (%)": 213.4496567505721,
+        "Within 10%": 7.6923076923076925,
+        "Within 25%": 11.538461538461538,
+        "Within 50%": 26.923076923076923,
+        "Zero Predictions": 0
+    },
+    "model_config": {
+        "model_version": "1.0",
+        "features": "fusion_threat_1",
+        "algorithm": "ridge",
+        "target": "sqrt",
+        "alpha": 0.01,
+        "solver": "lsqr",
+        "tolerance": 1e-06,
+        "high_bounty_weight": 2.0,
+        "high_bounty_threshold": 1000000000,
+        "threat_weight": 1.0,
+        "training_policy": "all",
+        "selection_metric": "MAE",
+        "tfidf_config": {
+            "stop_words": "english",
+            "ngram_range": [
+                1,
+                2
+            ],
+            "min_df": 2,
+            "max_features": 10000,
+            "sublinear_tf": true
+        },
+        "embedding_config": "a0f792fc1dfb94d6"
+    },
+    "test_used_for_model_selection": false,
+    "context_aware_llm_features_used": false,
+    "dataset_sha256": "1201aed9e48a6fd4daf028079f8e034677016fa54f58ba3c1e0a424c071a991d",
+    "split_sha256": "0964fca5872d16091ae580eb3641f6d04178c5ef5ae4f7ec8e34a5847de27a6b",
+    "evaluation_note": "The reserved partition was excluded from model fitting and hyperparameter selection, but was included in initial exploratory analysis."
+}
