@@ -1,0 +1,68 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.conda/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Raw and processed datasets
+data/character_corpus.json
+data/character_corpus_cleaned.json
+data/bounty_dataset.csv
+
+# Generated caches
+data/embeddings/
+data/context_profile_cache/
+data/metadata_cache/
+
+# Extraction and metadata audit files
+data/audit/
+
+# Trained model artefacts
+models/*.joblib
+models/*.pkl
+models/*.pt
+models/*.pth
+models/*.safetensors
+
+# Model downloads
+.cache/
+huggingface_cache/
+
+# Local application metadata
+app/data/characters.csv
+
+# Temporary files and logs
+*.tmp
+*.log
+
+# Testing and build artefacts
+.pytest_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
